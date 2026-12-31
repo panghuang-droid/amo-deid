@@ -1,0 +1,6 @@
+﻿method,n_docs,doc_hard_leak,doc_hard_leak_ci_low,doc_hard_leak_ci_high,direct_residual,quasi_residual,hard_negative_alteration_rate,real_ie_strict_precision,real_ie_strict_recall,real_ie_strict_f1,strict_f1_delta_vs_raw,real_ie_lenient_f1,clinical_term_preservation,candidate_new_span_accepted,unsafe_detected_direct
+fixed_typed_mask,100,0.46,0.365606,0.557353,0.113547,0.3775,0.073333,0.7228,0.6925,0.7044,0.0535,0.941,1.0,0,1/648
+single_op_pseudonymize,100,0.47,0.375107,0.567113,0.117547,0.405,0.073333,0.625,0.6038,0.6117,-0.0391,0.9285,1.0,0,3/648
+multi_op_no_audit,100,0.47,0.375107,0.567113,0.117547,0.405,0.073333,0.6372,0.6165,0.6242,-0.0267,0.9385,1.0,0,3/648
+amo_deid_no_safety_net,100,0.14,0.085263,0.221374,0.032302,0.310833,0.073333,0.668,0.6387,0.6498,-0.001,0.9431,1.0,104,0/648
+amo_deid,100,0.14,0.085263,0.221374,0.032302,0.310833,0.073333,0.668,0.6387,0.6498,-0.001,0.9431,1.0,104,0/648

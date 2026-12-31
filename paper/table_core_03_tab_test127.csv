@@ -1,0 +1,7 @@
+﻿split,method,n_evaluated,n_missing,token_recall,mention_recall,token_precision,token_f1,recall_direct,recall_quasi
+test_primary,fixed_typed_mask,127,0,0.6912,0.582896,0.599194,0.641917,0.884183,0.572095
+test_primary,fixed_delete,127,0,0.6912,0.582896,0.599194,0.641917,0.884183,0.572095
+test_primary,single_op_pseudonymize,127,0,0.6912,0.582896,0.599904,0.642324,0.884183,0.572095
+test_primary,multi_op_no_audit,127,0,0.6912,0.582896,0.599194,0.641917,0.884183,0.572095
+test_primary,amo_deid_no_safety_net,127,0,0.794286,0.72972,0.628487,0.701726,0.962835,0.743355
+test_primary,amo_deid,127,0,0.794286,0.72972,0.628487,0.701726,0.962835,0.743355

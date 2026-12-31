@@ -1,0 +1,7 @@
+﻿method,strict_precision,strict_recall,strict_f1,strict_f1_delta_vs_raw,lenient_precision,lenient_recall,lenient_f1,lenient_f1_delta_vs_raw,term_preservation,docs
+raw_undeidentified,0.6685,0.6398,0.6509,0.0,0.9647,0.9218,0.9382,0.0,1.0,100
+amo_deid,0.668,0.6387,0.6498,-0.001,0.975,0.9255,0.9431,0.0049,1.0,100
+amo_deid_no_safety_net,0.668,0.6387,0.6498,-0.001,0.975,0.9255,0.9431,0.0049,1.0,100
+fixed_typed_mask,0.7228,0.6925,0.7044,0.0535,0.97,0.9247,0.941,0.0028,1.0,100
+multi_op_no_audit,0.6372,0.6165,0.6242,-0.0267,0.9625,0.9263,0.9385,0.0003,1.0,100
+single_op_pseudonymize,0.625,0.6038,0.6117,-0.0391,0.9525,0.9163,0.9285,-0.0097,1.0,100

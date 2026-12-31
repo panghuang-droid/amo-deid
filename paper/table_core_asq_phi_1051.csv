@@ -1,0 +1,6 @@
+﻿method,n_docs,doc_hard_leak,doc_hard_leak_ci_low,doc_hard_leak_ci_high,direct_residual,quasi_residual,detected_direct_leak_rate,hard_negative_alteration_rate,dictionary_proxy_ie_f1,clinical_term_recall_proxy,new_span_proposed,new_span_accepted,new_span_invalid_span,new_span_overlap_rejected,new_span_duplicate,new_span_out_of_scope,calls,cost_cny_run_level
+fixed_typed_mask,1051,0.74215,0.714854,0.767682,0.404091,0.313987,0.001903,0.146527,0.762131,1.0,0,0,0,0,0,0,976,1.907711
+single_op_pseudonymize,1051,0.74215,0.714854,0.767682,0.404329,0.313987,0.002379,0.146527,0.762131,1.0,0,0,0,0,0,0,976,1.907711
+multi_op_no_audit,1051,0.74215,0.714854,0.767682,0.404329,0.313987,0.002379,0.146527,0.762131,1.0,0,0,0,0,0,0,976,1.907711
+amo_deid_no_safety_net,1051,0.023787,0.016163,0.034879,0.017047,0.011418,0.001903,0.146527,0.762131,1.0,1774,1764,0,10,0,0,976,1.907711
+amo_deid,1051,0.023787,0.016163,0.034879,0.017047,0.011418,0.001903,0.146527,0.762131,1.0,1774,1764,0,10,0,0,976,1.907711

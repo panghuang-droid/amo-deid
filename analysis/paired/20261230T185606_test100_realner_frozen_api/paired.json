@@ -1,0 +1,252 @@
+{
+  "run": "runs/20261230T185606_test100_realner_frozen_api",
+  "split": "test",
+  "methods": [
+    "amo_deid",
+    "amo_deid_no_safety_net",
+    "fixed_typed_mask",
+    "multi_op_no_audit",
+    "single_op_pseudonymize"
+  ],
+  "cost": {
+    "calls": 110,
+    "completion_tokens": 112034,
+    "cost_cny": 0.348359,
+    "cost_per_doc": 0.003484,
+    "prompt_tokens": 124291
+  },
+  "transitions": {
+    "fixed_typed_mask": {
+      "improved": 32,
+      "worsened": 0,
+      "both_leak": 14,
+      "both_clean": 54
+    },
+    "single_op_pseudonymize": {
+      "improved": 33,
+      "worsened": 0,
+      "both_leak": 14,
+      "both_clean": 53
+    },
+    "multi_op_no_audit": {
+      "improved": 33,
+      "worsened": 0,
+      "both_leak": 14,
+      "both_clean": 53
+    }
+  },
+  "bootstrap": {
+    "fixed_typed_mask|doc_hard_leak": {
+      "mean": -0.32,
+      "ci_low": -0.41,
+      "ci_high": -0.23,
+      "clusters": 50
+    },
+    "fixed_typed_mask|direct_residual_rate": {
+      "mean": -0.0812,
+      "ci_low": -0.1037,
+      "ci_high": -0.0594,
+      "clusters": 50
+    },
+    "fixed_typed_mask|quasi_residual_rate": {
+      "mean": -0.0667,
+      "ci_low": -0.11,
+      "ci_high": -0.03,
+      "clusters": 50
+    },
+    "single_op_pseudonymize|doc_hard_leak": {
+      "mean": -0.33,
+      "ci_low": -0.42,
+      "ci_high": -0.24,
+      "clusters": 50
+    },
+    "single_op_pseudonymize|direct_residual_rate": {
+      "mean": -0.0852,
+      "ci_low": -0.108,
+      "ci_high": -0.0627,
+      "clusters": 50
+    },
+    "single_op_pseudonymize|quasi_residual_rate": {
+      "mean": -0.0942,
+      "ci_low": -0.1492,
+      "ci_high": -0.0458,
+      "clusters": 50
+    },
+    "multi_op_no_audit|doc_hard_leak": {
+      "mean": -0.33,
+      "ci_low": -0.42,
+      "ci_high": -0.24,
+      "clusters": 50
+    },
+    "multi_op_no_audit|direct_residual_rate": {
+      "mean": -0.0852,
+      "ci_low": -0.108,
+      "ci_high": -0.0627,
+      "clusters": 50
+    },
+    "multi_op_no_audit|quasi_residual_rate": {
+      "mean": -0.0942,
+      "ci_low": -0.1492,
+      "ci_high": -0.0458,
+      "clusters": 50
+    },
+    "amo_deid_no_safety_net|doc_hard_leak": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "clusters": 50
+    },
+    "amo_deid_no_safety_net|direct_residual_rate": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "clusters": 50
+    },
+    "amo_deid_no_safety_net|quasi_residual_rate": {
+      "mean": 0.0,
+      "ci_low": 0.0,
+      "ci_high": 0.0,
+      "clusters": 50
+    }
+  },
+  "holm_raw_p": {
+    "single_op_pseudonymize": 1.991740106177531e-12,
+    "multi_op_no_audit": 1.991740106177531e-12,
+    "fixed_typed_mask": 3.1945557310564254e-12
+  },
+  "holm_doc_hard_leak": {
+    "single_op_pseudonymize": "p = 1.992e-12（Holm 校正，正态近似）",
+    "multi_op_no_audit": "p = 1.992e-12（Holm 校正，正态近似）",
+    "fixed_typed_mask": "p = 3.195e-12（Holm 校正，正态近似）"
+  },
+  "candidate_counts": {
+    "exact_typed": 52,
+    "exact_type_mismatch": 7,
+    "derived_text_false_new": 36,
+    "nonphi_false_new": 7,
+    "boundary_extend": 2
+  },
+  "hard_negative_docs": [
+    {
+      "doc_id": "pre_00078",
+      "stratum": "nursing_handoff",
+      "altered": 1,
+      "total": 1,
+      "fragments": [
+        "The patient had COVID-19 in the previous winter and recovered fully."
+      ]
+    },
+    {
+      "doc_id": "pre_00107",
+      "stratum": "tumor_board",
+      "altered": 1,
+      "total": 1,
+      "fragments": [
+        "She was moved to room 12 after the night shift handover."
+      ]
+    },
+    {
+      "doc_id": "pre_00138",
+      "stratum": "discharge_summary",
+      "altered": 1,
+      "total": 1,
+      "fragments": [
+        "The patient had COVID-19 in the previous winter and recovered fully."
+      ]
+    },
+    {
+      "doc_id": "pre_00148",
+      "stratum": "hard_date_numeric",
+      "altered": 1,
+      "total": 3,
+      "fragments": [
+        "140/90"
+      ]
+    },
+    {
+      "doc_id": "pre_00157",
+      "stratum": "referral_letter",
+      "altered": 1,
+      "total": 1,
+      "fragments": [
+        "The patient had COVID-19 in the previous winter and recovered fully."
+      ]
+    },
+    {
+      "doc_id": "pre_00207",
+      "stratum": "hard_date_numeric",
+      "altered": 1,
+      "total": 3,
+      "fragments": [
+        "stage 3"
+      ]
+    },
+    {
+      "doc_id": "pre_00247",
+      "stratum": "triage_note",
+      "altered": 1,
+      "total": 1,
+      "fragments": [
+        "The patient had COVID-19 in the previous winter and recovered fully."
+      ]
+    },
+    {
+      "doc_id": "pre_00278",
+      "stratum": "progress_note",
+      "altered": 1,
+      "total": 1,
+      "fragments": [
+        "The patient had COVID-19 in the previous winter and recovered fully."
+      ]
+    },
+    {
+      "doc_id": "pre_00448",
+      "stratum": "hard_date_numeric",
+      "altered": 1,
+      "total": 3,
+      "fragments": [
+        "stage 3"
+      ]
+    },
+    {
+      "doc_id": "pre_00457",
+      "stratum": "hard_date_numeric",
+      "altered": 1,
+      "total": 3,
+      "fragments": [
+        "sepsis-3"
+      ]
+    }
+  ],
+  "safety_net": {
+    "available": true,
+    "consistent_docs": 100,
+    "excluded_docs": [],
+    "by_method": {
+      "amo_deid_no_safety_net": {
+        "doc_hard_leak": 0.14,
+        "direct_residual_rate": 0.0323,
+        "quasi_residual_rate": 0.3108,
+        "unsafe_detected_direct": 0,
+        "new_span_accepted": 104,
+        "fp_corrections": 0,
+        "llm_calls": 110
+      },
+      "amo_deid": {
+        "doc_hard_leak": 0.14,
+        "direct_residual_rate": 0.0323,
+        "quasi_residual_rate": 0.3108,
+        "unsafe_detected_direct": 0,
+        "new_span_accepted": 104,
+        "fp_corrections": 0,
+        "llm_calls": 110
+      }
+    },
+    "paired_diff_right_minus_left": {
+      "doc_hard_leak": 0.0,
+      "direct_residual_rate": 0.0,
+      "quasi_residual_rate": 0.0,
+      "unsafe_detected_direct": 0
+    }
+  }
+}

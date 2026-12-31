@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this software or the AMO-DeID synthetic corpus, please cite it using the metadata below."
+type: software
+title: "AMO-DeID: Audit-guided Multi-Operator De-identification"
+authors:
+  - family-names: Xu
+    given-names: Donghai
+  - family-names: Wang
+    given-names: Di
+  - family-names: Liu
+    given-names: Qing
+license: MIT
+repository-code: https://github.com/panghuang-droid/amo-deid

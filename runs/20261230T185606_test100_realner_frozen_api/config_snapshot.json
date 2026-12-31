@@ -1,0 +1,117 @@
+{
+  "policy_config": {
+    "allow_fp_correction": false,
+    "allow_new_spans": false,
+    "allowed_actions": {
+      "clinical": [
+        "keep"
+      ],
+      "direct": [
+        "delete",
+        "typed_mask",
+        "pseudonymize"
+      ],
+      "direct_date": [
+        "delete",
+        "typed_mask",
+        "pseudonymize",
+        "generalize"
+      ],
+      "quasi": [
+        "keep",
+        "delete",
+        "typed_mask",
+        "generalize",
+        "pseudonymize",
+        "semantic_replace"
+      ],
+      "unknown": [
+        "keep",
+        "delete",
+        "typed_mask"
+      ]
+    },
+    "direct_safety_net": true,
+    "entity_risk": {
+      "ADDRESS": "direct",
+      "AGE": "quasi",
+      "CLINICAL": "clinical",
+      "DATE": "direct_date",
+      "EMAIL": "direct",
+      "GEOGRAPHIC_LOCATION": "quasi",
+      "HOSPITAL": "direct",
+      "ID_NUMBER": "direct",
+      "MRN": "direct",
+      "NAME": "direct",
+      "OCCUPATION": "quasi",
+      "PHONE": "direct",
+      "SSN": "direct",
+      "URL": "direct",
+      "ZIP": "quasi"
+    },
+    "fail_closed": true,
+    "forbid_replacement_containing_source": true,
+    "mask_style": "bracket",
+    "max_llm_calls": 3,
+    "max_rounds": 3,
+    "min_exposed_improvement": 1,
+    "new_span_max_len": 80,
+    "new_span_types": [
+      "NAME",
+      "MRN",
+      "SSN",
+      "PHONE",
+      "EMAIL",
+      "ADDRESS",
+      "HOSPITAL",
+      "ID_NUMBER",
+      "URL",
+      "DATE",
+      "AGE",
+      "GEOGRAPHIC_LOCATION",
+      "ZIP"
+    ],
+    "preferred_action": {
+      "clinical": "keep",
+      "direct": "pseudonymize",
+      "direct_date": "generalize",
+      "quasi": "generalize",
+      "unknown": "typed_mask"
+    },
+    "protect_clinical": true,
+    "quasi_safety_net": true,
+    "tier_quasi_types": {
+      "L1": [],
+      "L2": [
+        "AGE",
+        "GEOGRAPHIC_LOCATION",
+        "ZIP"
+      ],
+      "L3": [
+        "AGE",
+        "GEOGRAPHIC_LOCATION",
+        "ZIP",
+        "OCCUPATION"
+      ]
+    },
+    "tier_scope": {
+      "L1": [
+        "direct",
+        "direct_date",
+        "clinical"
+      ],
+      "L2": [
+        "direct",
+        "direct_date",
+        "quasi",
+        "clinical"
+      ],
+      "L3": [
+        "direct",
+        "direct_date",
+        "quasi",
+        "clinical"
+      ]
+    }
+  }
+}

@@ -1,0 +1,2886 @@
+{
+  "categories": {
+    "dev": {
+      "comparisons": {
+        "amo_deid_vs_amo_deid_no_safety_net": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.749504,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.749504,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.954152,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.954152,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.758329,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.758329,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.714097,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.714097,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.64402,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.64402,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.801287,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.801287,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            }
+          },
+          "n_docs": 127,
+          "pairing": "trace_consistent_paired"
+        },
+        "amo_deid_vs_fixed_delete": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.749504,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.606122,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.126757,
+                0.160756
+              ],
+              "per_doc_mean_difference": 0.143941,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.119192,
+                0.168867
+              ],
+              "pooled_difference": 0.143382
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.954152,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.861592,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.049553,
+                0.109065
+              ],
+              "per_doc_mean_difference": 0.078081,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.054054,
+                0.134039
+              ],
+              "pooled_difference": 0.092561
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.758329,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.596049,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.142103,
+                0.18168
+              ],
+              "per_doc_mean_difference": 0.162071,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.134711,
+                0.191952
+              ],
+              "pooled_difference": 0.16228
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.714097,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.651555,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.048979,
+                0.067113
+              ],
+              "per_doc_mean_difference": 0.058011,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049356,
+                0.076874
+              ],
+              "pooled_difference": 0.062542
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.64402,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.614022,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.02324,
+                0.034886
+              ],
+              "per_doc_mean_difference": 0.02898,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021786,
+                0.038883
+              ],
+              "pooled_difference": 0.029998
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.801287,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.693976,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.085085,
+                0.1129
+              ],
+              "per_doc_mean_difference": 0.098976,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.086152,
+                0.130015
+              ],
+              "pooled_difference": 0.107311
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_fixed_typed_mask": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.749504,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.606122,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.127578,
+                0.160925
+              ],
+              "per_doc_mean_difference": 0.143941,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.11957,
+                0.168797
+              ],
+              "pooled_difference": 0.143382
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.954152,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.861592,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.048662,
+                0.110038
+              ],
+              "per_doc_mean_difference": 0.078081,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.05332,
+                0.134897
+              ],
+              "pooled_difference": 0.092561
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.758329,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.596049,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.143085,
+                0.182036
+              ],
+              "per_doc_mean_difference": 0.162071,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.135195,
+                0.191495
+              ],
+              "pooled_difference": 0.16228
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.714097,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.651555,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.049568,
+                0.067257
+              ],
+              "per_doc_mean_difference": 0.058011,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049946,
+                0.076585
+              ],
+              "pooled_difference": 0.062542
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.64402,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.614022,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.023499,
+                0.034986
+              ],
+              "per_doc_mean_difference": 0.02898,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.022057,
+                0.039079
+              ],
+              "pooled_difference": 0.029998
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.801287,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.693976,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.085847,
+                0.113044
+              ],
+              "per_doc_mean_difference": 0.098976,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.087296,
+                0.129457
+              ],
+              "pooled_difference": 0.107311
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_multi_op_no_audit": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.749504,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.606122,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.126972,
+                0.160415
+              ],
+              "per_doc_mean_difference": 0.143941,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.119165,
+                0.167793
+              ],
+              "pooled_difference": 0.143382
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.954152,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.861592,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.04903,
+                0.108358
+              ],
+              "per_doc_mean_difference": 0.078081,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.053648,
+                0.132724
+              ],
+              "pooled_difference": 0.092561
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.758329,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.596049,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.142825,
+                0.181106
+              ],
+              "per_doc_mean_difference": 0.162071,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.13433,
+                0.190687
+              ],
+              "pooled_difference": 0.16228
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.714097,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.651555,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.049163,
+                0.067124
+              ],
+              "per_doc_mean_difference": 0.058011,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049462,
+                0.076136
+              ],
+              "pooled_difference": 0.062542
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.64402,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.614022,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.023302,
+                0.034814
+              ],
+              "per_doc_mean_difference": 0.02898,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021828,
+                0.038737
+              ],
+              "pooled_difference": 0.029998
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.801287,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.693976,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.085503,
+                0.112414
+              ],
+              "per_doc_mean_difference": 0.098976,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.086514,
+                0.128886
+              ],
+              "pooled_difference": 0.107311
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_single_op_pseudonymize": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.749504,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.606122,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.12707,
+                0.16114
+              ],
+              "per_doc_mean_difference": 0.143941,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.119207,
+                0.16966
+              ],
+              "pooled_difference": 0.143382
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.954152,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.861592,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.049801,
+                0.109584
+              ],
+              "per_doc_mean_difference": 0.078081,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.053945,
+                0.134832
+              ],
+              "pooled_difference": 0.092561
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.758329,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.596049,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.142274,
+                0.182311
+              ],
+              "per_doc_mean_difference": 0.162071,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.134084,
+                0.192609
+              ],
+              "pooled_difference": 0.16228
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.714097,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.651555,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.049153,
+                0.067278
+              ],
+              "per_doc_mean_difference": 0.058011,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049754,
+                0.07668
+              ],
+              "pooled_difference": 0.062542
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.64402,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.614022,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.023346,
+                0.035083
+              ],
+              "per_doc_mean_difference": 0.02898,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021916,
+                0.038996
+              ],
+              "pooled_difference": 0.029998
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.801287,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.693976,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.085587,
+                0.112766
+              ],
+              "per_doc_mean_difference": 0.098976,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.086627,
+                0.129725
+              ],
+              "pooled_difference": 0.107311
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        }
+      },
+      "n_docs": 127
+    },
+    "dev_engineering": {
+      "comparisons": {
+        "amo_deid_vs_amo_deid_no_safety_net": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.770223,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.770223,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.937931,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.937931,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.769282,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.769282,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.720127,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.720127,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.649423,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.649423,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.808108,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.808108,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            }
+          },
+          "n_docs": 50,
+          "pairing": "trace_consistent_paired"
+        },
+        "amo_deid_vs_fixed_delete": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.770223,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.625407,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.110616,
+                0.169565
+              ],
+              "per_doc_mean_difference": 0.139281,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.100149,
+                0.197927
+              ],
+              "pooled_difference": 0.144815
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.937931,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.878161,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.013333,
+                0.08917
+              ],
+              "per_doc_mean_difference": 0.047738,
+              "pooled_bootstrap_p_two_sided": 0.0024,
+              "pooled_ci95": [
+                0.014988,
+                0.114895
+              ],
+              "pooled_difference": 0.05977
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.769282,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.603622,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.128813,
+                0.198719
+              ],
+              "per_doc_mean_difference": 0.162882,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.114277,
+                0.226997
+              ],
+              "pooled_difference": 0.165661
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.720127,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.66157,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.03762,
+                0.066649
+              ],
+              "per_doc_mean_difference": 0.050925,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.036189,
+                0.086237
+              ],
+              "pooled_difference": 0.058557
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.649423,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.621262,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.016322,
+                0.036147
+              ],
+              "per_doc_mean_difference": 0.025318,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.014596,
+                0.045849
+              ],
+              "pooled_difference": 0.028161
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.808108,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.707472,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.067457,
+                0.112824
+              ],
+              "per_doc_mean_difference": 0.088877,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.063353,
+                0.144585
+              ],
+              "pooled_difference": 0.100636
+            }
+          },
+          "n_docs": 50,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_fixed_typed_mask": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.770223,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.625407,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.111939,
+                0.169582
+              ],
+              "per_doc_mean_difference": 0.139281,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.101228,
+                0.197946
+              ],
+              "pooled_difference": 0.144815
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.937931,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.878161,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0125,
+                0.088214
+              ],
+              "per_doc_mean_difference": 0.047738,
+              "pooled_bootstrap_p_two_sided": 0.0048,
+              "pooled_ci95": [
+                0.014408,
+                0.116166
+              ],
+              "pooled_difference": 0.05977
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.769282,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.603622,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.130124,
+                0.19797
+              ],
+              "per_doc_mean_difference": 0.162882,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.115697,
+                0.227342
+              ],
+              "pooled_difference": 0.165661
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.720127,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.66157,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.038111,
+                0.065642
+              ],
+              "per_doc_mean_difference": 0.050925,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.03681,
+                0.085719
+              ],
+              "pooled_difference": 0.058557
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.649423,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.621262,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.016576,
+                0.03563
+              ],
+              "per_doc_mean_difference": 0.025318,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.01506,
+                0.0454
+              ],
+              "pooled_difference": 0.028161
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.808108,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.707472,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.068851,
+                0.111552
+              ],
+              "per_doc_mean_difference": 0.088877,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.065118,
+                0.143697
+              ],
+              "pooled_difference": 0.100636
+            }
+          },
+          "n_docs": 50,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_multi_op_no_audit": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.770223,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.625407,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.110777,
+                0.169821
+              ],
+              "per_doc_mean_difference": 0.139281,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.100111,
+                0.197457
+              ],
+              "pooled_difference": 0.144815
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.937931,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.878161,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.014152,
+                0.090476
+              ],
+              "per_doc_mean_difference": 0.047738,
+              "pooled_bootstrap_p_two_sided": 0.0032,
+              "pooled_ci95": [
+                0.015789,
+                0.11833
+              ],
+              "pooled_difference": 0.05977
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.769282,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.603622,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.12917,
+                0.198822
+              ],
+              "per_doc_mean_difference": 0.162882,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.114201,
+                0.226
+              ],
+              "pooled_difference": 0.165661
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.720127,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.66157,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.037889,
+                0.065917
+              ],
+              "per_doc_mean_difference": 0.050925,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.036375,
+                0.085412
+              ],
+              "pooled_difference": 0.058557
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.649423,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.621262,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.016566,
+                0.035642
+              ],
+              "per_doc_mean_difference": 0.025318,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.014969,
+                0.045761
+              ],
+              "pooled_difference": 0.028161
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.808108,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.707472,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.067893,
+                0.111971
+              ],
+              "per_doc_mean_difference": 0.088877,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.064082,
+                0.143075
+              ],
+              "pooled_difference": 0.100636
+            }
+          },
+          "n_docs": 50,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_single_op_pseudonymize": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.770223,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.625407,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.111724,
+                0.169331
+              ],
+              "per_doc_mean_difference": 0.139281,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.101237,
+                0.197391
+              ],
+              "pooled_difference": 0.144815
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.937931,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.878161,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.0125,
+                0.089051
+              ],
+              "per_doc_mean_difference": 0.047738,
+              "pooled_bootstrap_p_two_sided": 0.0036,
+              "pooled_ci95": [
+                0.01415,
+                0.118484
+              ],
+              "pooled_difference": 0.05977
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.769282,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.603622,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.130691,
+                0.198387
+              ],
+              "per_doc_mean_difference": 0.162882,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.115962,
+                0.225724
+              ],
+              "pooled_difference": 0.165661
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.720127,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.66157,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.038019,
+                0.066061
+              ],
+              "per_doc_mean_difference": 0.050925,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.036693,
+                0.086116
+              ],
+              "pooled_difference": 0.058557
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.649423,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.621262,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.016577,
+                0.035719
+              ],
+              "per_doc_mean_difference": 0.025318,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.014951,
+                0.046175
+              ],
+              "pooled_difference": 0.028161
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.808108,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.707472,
+              "n_docs": 50,
+              "per_doc_mean_ci95": [
+                0.068237,
+                0.111848
+              ],
+              "per_doc_mean_difference": 0.088877,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.064745,
+                0.143623
+              ],
+              "pooled_difference": 0.100636
+            }
+          },
+          "n_docs": 50,
+          "pairing": "all_docs_paired"
+        }
+      },
+      "n_docs": 50
+    },
+    "dev_other": {
+      "comparisons": {
+        "amo_deid_vs_amo_deid_no_safety_net": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.738036,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.738036,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.963939,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.963939,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.752008,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.752008,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.710743,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.710743,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.641,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.641,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.797514,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.797514,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            }
+          },
+          "n_docs": 77,
+          "pairing": "trace_consistent_paired"
+        },
+        "amo_deid_vs_fixed_delete": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.738036,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.595447,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.127363,
+                0.167361
+              ],
+              "per_doc_mean_difference": 0.146967,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.116988,
+                0.170033
+              ],
+              "pooled_difference": 0.142589
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.963939,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.851595,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.058508,
+                0.141468
+              ],
+              "per_doc_mean_difference": 0.097784,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.060316,
+                0.171132
+              ],
+              "pooled_difference": 0.112344
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.752008,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.591679,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.138694,
+                0.185358
+              ],
+              "per_doc_mean_difference": 0.161545,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.130821,
+                0.192004
+              ],
+              "pooled_difference": 0.160329
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.710743,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.645976,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.051865,
+                0.073863
+              ],
+              "per_doc_mean_difference": 0.062612,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.050075,
+                0.080579
+              ],
+              "pooled_difference": 0.064767
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.641,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.609961,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.024583,
+                0.03859
+              ],
+              "per_doc_mean_difference": 0.031358,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021691,
+                0.041164
+              ],
+              "pooled_difference": 0.031039
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.797514,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.686511,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.089321,
+                0.12285
+              ],
+              "per_doc_mean_difference": 0.105534,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.087431,
+                0.135709
+              ],
+              "pooled_difference": 0.111004
+            }
+          },
+          "n_docs": 77,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_fixed_typed_mask": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.738036,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.595447,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.126683,
+                0.167817
+              ],
+              "per_doc_mean_difference": 0.146967,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.115813,
+                0.170315
+              ],
+              "pooled_difference": 0.142589
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.963939,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.851595,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.056282,
+                0.141857
+              ],
+              "per_doc_mean_difference": 0.097784,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.059508,
+                0.170357
+              ],
+              "pooled_difference": 0.112344
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.752008,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.591679,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.137856,
+                0.185713
+              ],
+              "per_doc_mean_difference": 0.161545,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.129877,
+                0.19287
+              ],
+              "pooled_difference": 0.160329
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.710743,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.645976,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.051293,
+                0.074747
+              ],
+              "per_doc_mean_difference": 0.062612,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.04971,
+                0.081346
+              ],
+              "pooled_difference": 0.064767
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.641,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.609961,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.024411,
+                0.038732
+              ],
+              "per_doc_mean_difference": 0.031358,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021243,
+                0.041335
+              ],
+              "pooled_difference": 0.031039
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.797514,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.686511,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.088823,
+                0.123686
+              ],
+              "per_doc_mean_difference": 0.105534,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.086999,
+                0.136856
+              ],
+              "pooled_difference": 0.111004
+            }
+          },
+          "n_docs": 77,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_multi_op_no_audit": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.738036,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.595447,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.127171,
+                0.167373
+              ],
+              "per_doc_mean_difference": 0.146967,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.116473,
+                0.170054
+              ],
+              "pooled_difference": 0.142589
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.963939,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.851595,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.059119,
+                0.141612
+              ],
+              "per_doc_mean_difference": 0.097784,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.059236,
+                0.16848
+              ],
+              "pooled_difference": 0.112344
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.752008,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.591679,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.137801,
+                0.185808
+              ],
+              "per_doc_mean_difference": 0.161545,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.129944,
+                0.192509
+              ],
+              "pooled_difference": 0.160329
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.710743,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.645976,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.051639,
+                0.074336
+              ],
+              "per_doc_mean_difference": 0.062612,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.05029,
+                0.0808
+              ],
+              "pooled_difference": 0.064767
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.641,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.609961,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.0246,
+                0.038664
+              ],
+              "per_doc_mean_difference": 0.031358,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021696,
+                0.041372
+              ],
+              "pooled_difference": 0.031039
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.797514,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.686511,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.08897,
+                0.123114
+              ],
+              "per_doc_mean_difference": 0.105534,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.088271,
+                0.136368
+              ],
+              "pooled_difference": 0.111004
+            }
+          },
+          "n_docs": 77,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_single_op_pseudonymize": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.738036,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.595447,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.126231,
+                0.167724
+              ],
+              "per_doc_mean_difference": 0.146967,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.115941,
+                0.169942
+              ],
+              "pooled_difference": 0.142589
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.963939,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.851595,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.057212,
+                0.141186
+              ],
+              "per_doc_mean_difference": 0.097784,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.059275,
+                0.170398
+              ],
+              "pooled_difference": 0.112344
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.752008,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.591679,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.13786,
+                0.185839
+              ],
+              "per_doc_mean_difference": 0.161545,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.129651,
+                0.191642
+              ],
+              "pooled_difference": 0.160329
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.710743,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.645976,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.051488,
+                0.074355
+              ],
+              "per_doc_mean_difference": 0.062612,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049883,
+                0.080222
+              ],
+              "pooled_difference": 0.064767
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.641,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.609961,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.024566,
+                0.038759
+              ],
+              "per_doc_mean_difference": 0.031358,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021522,
+                0.041191
+              ],
+              "pooled_difference": 0.031039
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.797514,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.686511,
+              "n_docs": 77,
+              "per_doc_mean_ci95": [
+                0.088494,
+                0.123407
+              ],
+              "per_doc_mean_difference": 0.105534,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.087374,
+                0.135019
+              ],
+              "pooled_difference": 0.111004
+            }
+          },
+          "n_docs": 77,
+          "pairing": "all_docs_paired"
+        }
+      },
+      "n_docs": 77
+    },
+    "test": {
+      "comparisons": {
+        "amo_deid_vs_amo_deid_no_safety_net": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.72972,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.72972,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.962835,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.962835,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.743355,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.743355,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.701726,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.701726,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.628487,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.628487,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.794286,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.794286,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            }
+          },
+          "n_docs": 127,
+          "pairing": "trace_consistent_paired"
+        },
+        "amo_deid_vs_fixed_delete": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.72972,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.582896,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.127159,
+                0.161813
+              ],
+              "per_doc_mean_difference": 0.14398,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.123927,
+                0.172392
+              ],
+              "pooled_difference": 0.146824
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.962835,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.884183,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.044296,
+                0.103906
+              ],
+              "per_doc_mean_difference": 0.073251,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.043292,
+                0.117704
+              ],
+              "pooled_difference": 0.078652
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.743355,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.572095,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.142734,
+                0.185048
+              ],
+              "per_doc_mean_difference": 0.163085,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.142323,
+                0.203756
+              ],
+              "pooled_difference": 0.17126
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.701726,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.641917,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.045976,
+                0.061852
+              ],
+              "per_doc_mean_difference": 0.053595,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049902,
+                0.07099
+              ],
+              "pooled_difference": 0.05981
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.628487,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.599194,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.020641,
+                0.032449
+              ],
+              "per_doc_mean_difference": 0.026313,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.022928,
+                0.036843
+              ],
+              "pooled_difference": 0.029294
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.794286,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.6912,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.082651,
+                0.107319
+              ],
+              "per_doc_mean_difference": 0.094655,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.085907,
+                0.121826
+              ],
+              "pooled_difference": 0.103086
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_fixed_typed_mask": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.72972,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.582896,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.127366,
+                0.161804
+              ],
+              "per_doc_mean_difference": 0.14398,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.123938,
+                0.171672
+              ],
+              "pooled_difference": 0.146824
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.962835,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.884183,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.043265,
+                0.105802
+              ],
+              "per_doc_mean_difference": 0.073251,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.043435,
+                0.119784
+              ],
+              "pooled_difference": 0.078652
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.743355,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.572095,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.142725,
+                0.183839
+              ],
+              "per_doc_mean_difference": 0.163085,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.141748,
+                0.203218
+              ],
+              "pooled_difference": 0.17126
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.701726,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.641917,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.046181,
+                0.061439
+              ],
+              "per_doc_mean_difference": 0.053595,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049928,
+                0.070784
+              ],
+              "pooled_difference": 0.05981
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.628487,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.599194,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.020728,
+                0.032149
+              ],
+              "per_doc_mean_difference": 0.026313,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.022793,
+                0.036656
+              ],
+              "pooled_difference": 0.029294
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.794286,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.6912,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.082856,
+                0.106922
+              ],
+              "per_doc_mean_difference": 0.094655,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.08636,
+                0.120943
+              ],
+              "pooled_difference": 0.103086
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_multi_op_no_audit": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.72972,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.582896,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.127047,
+                0.161182
+              ],
+              "per_doc_mean_difference": 0.14398,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.12382,
+                0.171145
+              ],
+              "pooled_difference": 0.146824
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.962835,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.884183,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.043674,
+                0.106014
+              ],
+              "per_doc_mean_difference": 0.073251,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.042113,
+                0.118227
+              ],
+              "pooled_difference": 0.078652
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.743355,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.572095,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.142695,
+                0.184044
+              ],
+              "per_doc_mean_difference": 0.163085,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.142045,
+                0.202573
+              ],
+              "pooled_difference": 0.17126
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.701726,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.641917,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.045958,
+                0.061463
+              ],
+              "per_doc_mean_difference": 0.053595,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049723,
+                0.07054
+              ],
+              "pooled_difference": 0.05981
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.628487,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.599194,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.020453,
+                0.032239
+              ],
+              "per_doc_mean_difference": 0.026313,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.022728,
+                0.036337
+              ],
+              "pooled_difference": 0.029294
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.794286,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.6912,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.082745,
+                0.106941
+              ],
+              "per_doc_mean_difference": 0.094655,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.086369,
+                0.120761
+              ],
+              "pooled_difference": 0.103086
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_single_op_pseudonymize": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.72972,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.582896,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.127552,
+                0.161275
+              ],
+              "per_doc_mean_difference": 0.14398,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.124314,
+                0.171242
+              ],
+              "pooled_difference": 0.146824
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.962835,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.884183,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.043929,
+                0.105261
+              ],
+              "per_doc_mean_difference": 0.073251,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.043513,
+                0.117543
+              ],
+              "pooled_difference": 0.078652
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.743355,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.572095,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.143145,
+                0.183987
+              ],
+              "per_doc_mean_difference": 0.163085,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.142179,
+                0.202887
+              ],
+              "pooled_difference": 0.17126
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.701726,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.642324,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.045582,
+                0.060814
+              ],
+              "per_doc_mean_difference": 0.052956,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.049383,
+                0.070308
+              ],
+              "pooled_difference": 0.059402
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.628487,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.599904,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.019212,
+                0.031287
+              ],
+              "per_doc_mean_difference": 0.025182,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.021859,
+                0.035982
+              ],
+              "pooled_difference": 0.028583
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.794286,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.6912,
+              "n_docs": 127,
+              "per_doc_mean_ci95": [
+                0.083053,
+                0.107008
+              ],
+              "per_doc_mean_difference": 0.094655,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.086329,
+                0.120875
+              ],
+              "pooled_difference": 0.103086
+            }
+          },
+          "n_docs": 127,
+          "pairing": "all_docs_paired"
+        }
+      },
+      "n_docs": 127
+    },
+    "train": {
+      "comparisons": {
+        "amo_deid_vs_amo_deid_no_safety_net": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.672698,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.672698,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.916839,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.916839,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.709218,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.709218,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.69997,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.69997,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.656046,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.656046,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.750197,
+              "method_b": "amo_deid_no_safety_net",
+              "method_b_pooled": 0.750197,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.0,
+                0.0
+              ],
+              "per_doc_mean_difference": 0.0,
+              "pooled_bootstrap_p_two_sided": 1.0,
+              "pooled_ci95": [
+                0.0,
+                0.0
+              ],
+              "pooled_difference": 0.0
+            }
+          },
+          "n_docs": 1012,
+          "pairing": "trace_consistent_paired"
+        },
+        "amo_deid_vs_fixed_delete": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.672698,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.590246,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.094987,
+                0.104241
+              ],
+              "per_doc_mean_difference": 0.099668,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.077225,
+                0.087848
+              ],
+              "pooled_difference": 0.082452
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.916839,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.860985,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.048122,
+                0.068483
+              ],
+              "per_doc_mean_difference": 0.058195,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.045845,
+                0.066334
+              ],
+              "pooled_difference": 0.055854
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.709218,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.606694,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.109674,
+                0.12041
+              ],
+              "per_doc_mean_difference": 0.11496,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.096009,
+                0.109244
+              ],
+              "pooled_difference": 0.102525
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.69997,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.66885,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.033146,
+                0.037662
+              ],
+              "per_doc_mean_difference": 0.035378,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.028519,
+                0.03371
+              ],
+              "pooled_difference": 0.03112
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.656046,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.646625,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.011082,
+                0.01444
+              ],
+              "per_doc_mean_difference": 0.01277,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.007024,
+                0.011582
+              ],
+              "pooled_difference": 0.009421
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.750197,
+              "method_b": "fixed_delete",
+              "method_b_pooled": 0.692656,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.061161,
+                0.068022
+              ],
+              "per_doc_mean_difference": 0.064592,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.053344,
+                0.061851
+              ],
+              "pooled_difference": 0.05754
+            }
+          },
+          "n_docs": 1012,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_fixed_typed_mask": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.672698,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.590246,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.095092,
+                0.104244
+              ],
+              "per_doc_mean_difference": 0.099668,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.077194,
+                0.08765
+              ],
+              "pooled_difference": 0.082452
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.916839,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.860985,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.048369,
+                0.068441
+              ],
+              "per_doc_mean_difference": 0.058195,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.046094,
+                0.066722
+              ],
+              "pooled_difference": 0.055854
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.709218,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.606694,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.109533,
+                0.120283
+              ],
+              "per_doc_mean_difference": 0.11496,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.095905,
+                0.109097
+              ],
+              "pooled_difference": 0.102525
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.69997,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.66885,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.033127,
+                0.037543
+              ],
+              "per_doc_mean_difference": 0.035378,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.028492,
+                0.033733
+              ],
+              "pooled_difference": 0.03112
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.656046,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.646625,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.011064,
+                0.014468
+              ],
+              "per_doc_mean_difference": 0.01277,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.007016,
+                0.011614
+              ],
+              "pooled_difference": 0.009421
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.750197,
+              "method_b": "fixed_typed_mask",
+              "method_b_pooled": 0.692656,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.061157,
+                0.067953
+              ],
+              "per_doc_mean_difference": 0.064592,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.053133,
+                0.061865
+              ],
+              "pooled_difference": 0.05754
+            }
+          },
+          "n_docs": 1012,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_multi_op_no_audit": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.672698,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.590231,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.095048,
+                0.104137
+              ],
+              "per_doc_mean_difference": 0.099676,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.077345,
+                0.087809
+              ],
+              "pooled_difference": 0.082467
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.916839,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.860985,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.048287,
+                0.068611
+              ],
+              "per_doc_mean_difference": 0.058195,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.045709,
+                0.06653
+              ],
+              "pooled_difference": 0.055854
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.709218,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.606671,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.109526,
+                0.120159
+              ],
+              "per_doc_mean_difference": 0.114974,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.096079,
+                0.109089
+              ],
+              "pooled_difference": 0.102548
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.69997,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.668839,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.03317,
+                0.037585
+              ],
+              "per_doc_mean_difference": 0.035385,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.028637,
+                0.033724
+              ],
+              "pooled_difference": 0.031131
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.656046,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.646619,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.011127,
+                0.0144
+              ],
+              "per_doc_mean_difference": 0.012776,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.00707,
+                0.01164
+              ],
+              "pooled_difference": 0.009427
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.750197,
+              "method_b": "multi_op_no_audit",
+              "method_b_pooled": 0.692639,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.061213,
+                0.06792
+              ],
+              "per_doc_mean_difference": 0.064601,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.053424,
+                0.061828
+              ],
+              "pooled_difference": 0.057557
+            }
+          },
+          "n_docs": 1012,
+          "pairing": "all_docs_paired"
+        },
+        "amo_deid_vs_single_op_pseudonymize": {
+          "metrics": {
+            "mention_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.672698,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.589788,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.09554,
+                0.104571
+              ],
+              "per_doc_mean_difference": 0.100039,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.077859,
+                0.0882
+              ],
+              "pooled_difference": 0.08291
+            },
+            "recall_direct": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.916839,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.860985,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.048141,
+                0.068408
+              ],
+              "per_doc_mean_difference": 0.058195,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.045732,
+                0.066473
+              ],
+              "pooled_difference": 0.055854
+            },
+            "recall_quasi": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.709218,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.606671,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.109643,
+                0.120276
+              ],
+              "per_doc_mean_difference": 0.114974,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.09634,
+                0.109174
+              ],
+              "pooled_difference": 0.102548
+            },
+            "token_f1": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.69997,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.669125,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.033114,
+                0.037583
+              ],
+              "per_doc_mean_difference": 0.035269,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.028356,
+                0.033467
+              ],
+              "pooled_difference": 0.030844
+            },
+            "token_precision": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.656046,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.647304,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.010867,
+                0.014115
+              ],
+              "per_doc_mean_difference": 0.012476,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.006261,
+                0.010932
+              ],
+              "pooled_difference": 0.008742
+            },
+            "token_recall": {
+              "method_a": "amo_deid",
+              "method_a_pooled": 0.750197,
+              "method_b": "single_op_pseudonymize",
+              "method_b_pooled": 0.69247,
+              "n_docs": 1012,
+              "per_doc_mean_ci95": [
+                0.06156,
+                0.068179
+              ],
+              "per_doc_mean_difference": 0.064765,
+              "pooled_bootstrap_p_two_sided": 0.0,
+              "pooled_ci95": [
+                0.053549,
+                0.062111
+              ],
+              "pooled_difference": 0.057727
+            }
+          },
+          "n_docs": 1012,
+          "pairing": "all_docs_paired"
+        }
+      },
+      "n_docs": 1014
+    }
+  },
+  "elapsed_sec": 5.18,
+  "method": "document-level cluster bootstrap; each document/case is a cluster; paired resampling within category; percentile 95% CI; frozen config; deterministic seed",
+  "note": "Same frozen per-document official counts, same paired-document clustering and seed as original B=1000; expanding to B=5000 for stability recheck only; original B=1000 file left untouched.",
+  "paired_usable_docs": 1266,
+  "replicates": 5000,
+  "seed": 20261230,
+  "source_final_dir": "runs/20261230T212454_tab_full1268_config023_v2b_api/resume_20261230T221449/final"
+}

@@ -1,0 +1,23 @@
+{
+  "clinical_terms": 136,
+  "generator": "tools/generate_dev_corpus.py",
+  "hard_negatives": 40,
+  "n_docs": 40,
+  "n_virtual_patients": 20,
+  "note": "全合成开发语料，仅用于方法开发与调参；不可用于 ASQ-PHI 调参。",
+  "phi_tags": 384,
+  "seed": 20261230,
+  "sha256": "650afcccbc43aaf4244adcfbcd6a9f1a5c4836ce47213f4037f27b564b0ebcb7",
+  "split_counts": {
+    "dev": 8,
+    "test": 8,
+    "train": 24
+  },
+  "template_counts": {
+    "discharge_summary": 8,
+    "oncology_consult": 8,
+    "progress_note": 8,
+    "referral_letter": 8,
+    "triage_note": 8
+  }
+}

@@ -1,0 +1,16 @@
+{
+  "record_count": 1051,
+  "phi_positive_records": 832,
+  "hard_negative_records": 219,
+  "tags_total": 2973,
+  "matched_tags": 2973,
+  "unmatched_tags": 0,
+  "apostrophe_normalized_matches": 1,
+  "malformed_records": 0,
+  "invalid_tag_lines": 0,
+  "duplicate_or_conflicting_tags": 0,
+  "ambiguous_tags_multiple_occurrences": 3,
+  "overlapping_entities": 0,
+  "duplicate_query_texts": 0,
+  "offset_convention": "zero-based start; exclusive end"
+}

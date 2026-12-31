@@ -1,0 +1,105 @@
+﻿doc_id,type,text,verdict,gold_types,covers_initial_fn,occurrences
+pre_00007,MRN,MRN-4541442-A,exact_typed,MRN,True,1
+pre_00008,NAME,Amara Škoda,exact_typed,NAME,True,1
+pre_00008,AGE,50-year-old,exact_typed,AGE,True,1
+pre_00008,GEOGRAPHIC_LOCATION,retail cashier,exact_type_mismatch,OCCUPATION,True,1
+pre_00057,AGE,36-year-old,exact_typed,AGE,True,1
+pre_00058,AGE,36-year-old,exact_typed,AGE,True,1
+pre_00067,ADDRESS,902 Larkspur Avenue,exact_typed,ADDRESS,True,1
+pre_00078,MRN,MRN-1158052,exact_typed,MRN,True,1
+pre_00078,PHONE,(555) 288-3899,exact_typed,PHONE,True,1
+pre_00087,HOSPITAL,BKL,exact_typed,HOSPITAL,True,1
+pre_00098,NAME,Corbin Sinclair,derived_text_false_new,,False,0
+pre_00098,MRN,MRN-[IDENTIFIER],derived_text_false_new,,False,0
+pre_00098,HOSPITAL,Lomond Health Campus,derived_text_false_new,,False,0
+pre_00098,ID_NUMBER,elementary school teacher,exact_type_mismatch,OCCUPATION,True,1
+pre_00098,GEOGRAPHIC_LOCATION,local area,derived_text_false_new,,False,0
+pre_00107,HOSPITAL,Pinecrest Medical Center,exact_typed,HOSPITAL,True,1
+pre_00107,ID_NUMBER,civil engineer,exact_type_mismatch,OCCUPATION,True,1
+pre_00108,HOSPITAL,Pinecrest Medical Center,exact_typed,HOSPITAL,True,1
+pre_00128,MRN,MRN-7500543,exact_typed,MRN,True,1
+pre_00138,DATE,2023-08-17,exact_typed,DATE,True,1
+pre_00138,DATE,"January 16, 2023",exact_typed,DATE,True,1
+pre_00138,NAME,Tessa Brontë,exact_typed,NAME,True,2
+pre_00138,MRN,MRN-[IDENTIFIER],derived_text_false_new,,False,0
+pre_00138,DATE,1962,nonphi_false_new,,False,1
+pre_00138,DATE,2023,nonphi_false_new,,False,2
+pre_00138,GEOGRAPHIC_LOCATION,the wider metropolitan area,derived_text_false_new,,False,0
+pre_00138,PHONE,[PHONE],derived_text_false_new,,False,0
+pre_00138,EMAIL,[EMAIL],derived_text_false_new,,False,0
+pre_00138,EMAIL,[NAME]@[HOSPITAL].org,derived_text_false_new,,False,0
+pre_00138,HOSPITAL,Westmere Regional Hospital,derived_text_false_new,,False,0
+pre_00138,NAME,Dr. Arden Kingsley,derived_text_false_new,,False,0
+pre_00138,NAME,Morgan Bellamy,derived_text_false_new,,False,0
+pre_00138,DATE,2023,nonphi_false_new,,False,2
+pre_00148,MRN,MRN-5062390,exact_typed,MRN,True,1
+pre_00157,NAME,Sage Everett,derived_text_false_new,,False,0
+pre_00157,HOSPITAL,Alder Grove Medical Center,derived_text_false_new,,False,0
+pre_00157,MRN,MRN[IDENTIFIER],derived_text_false_new,,False,0
+pre_00157,PHONE,[PHONE],derived_text_false_new,,False,0
+pre_00157,NAME,Dr. Arden Cavanagh,derived_text_false_new,,False,0
+pre_00158,NAME,Björn Wu,exact_typed,NAME,True,1
+pre_00158,NAME,Gale Isley,derived_text_false_new,,False,0
+pre_00158,HOSPITAL,Lomond Health Campus,derived_text_false_new,,False,0
+pre_00158,ID_NUMBER,pastry chef,exact_type_mismatch,OCCUPATION,True,1
+pre_00158,GEOGRAPHIC_LOCATION,wider metropolitan area,derived_text_false_new,,False,0
+pre_00167,NAME,Dr. Park,exact_typed,NAME,True,1
+pre_00168,MRN,MRN-4102123,exact_typed,MRN,True,2
+pre_00168,MRN,MRN-4102123-A,exact_typed,MRN,True,1
+pre_00177,HOSPITAL,Summit Regional Hospital,exact_typed,HOSPITAL,True,1
+pre_00178,MRN,MRN-9945928-A,exact_typed,MRN,True,1
+pre_00178,HOSPITAL,Summit Regional Hospital,exact_typed,HOSPITAL,True,1
+pre_00178,GEOGRAPHIC_LOCATION,home health aide,exact_type_mismatch,OCCUPATION,True,1
+pre_00187,NAME,Zoë Sultana,exact_typed,NAME,True,1
+pre_00188,MRN,MRN-4038538,exact_typed,MRN,True,1
+pre_00197,MRN,MRN-1592511,exact_typed,MRN,True,2
+pre_00197,NAME,Dr. Mbeki,boundary_extend,NAME,False,1
+pre_00208,ZIP,23307,exact_typed,ZIP,True,1
+pre_00208,GEOGRAPHIC_LOCATION,Ashford,exact_typed,GEOGRAPHIC_LOCATION,True,1
+pre_00208,HOSPITAL,Westmere Regional Hospital,derived_text_false_new,,False,0
+pre_00208,NAME,Dr. Arden Thackeray,derived_text_false_new,,False,0
+pre_00208,NAME,Tessa O'Brien,exact_typed,NAME,True,2
+pre_00208,ZIP,233**,derived_text_false_new,,False,0
+pre_00208,DATE,1983,nonphi_false_new,,False,1
+pre_00208,DATE,2023,nonphi_false_new,,False,2
+pre_00217,MRN,MRN-7112918,exact_typed,MRN,True,1
+pre_00218,PHONE,(555) 570-4348,exact_typed,PHONE,True,1
+pre_00227,PHONE,(555) 528-7859,exact_typed,PHONE,True,1
+pre_00227,DATE,22 Oct 23,exact_typed,DATE,True,1
+pre_00238,DATE,2023-06-26,exact_typed,DATE,True,1
+pre_00247,HOSPITAL,Methodist Hospital,exact_typed,HOSPITAL,True,1
+pre_00257,MRN,MRN-5775884,exact_typed,MRN,True,1
+pre_00267,NAME,Ms. N'Guyen,boundary_extend,NAME,False,1
+pre_00267,MRN,MRN-6725207,exact_typed,MRN,True,2
+pre_00268,AGE,68-year-old,exact_typed,AGE,True,1
+pre_00308,HOSPITAL,Lakeview Health System,exact_typed,HOSPITAL,True,1
+pre_00327,MRN,MRN-4094442,exact_typed,MRN,True,1
+pre_00337,HOSPITAL,Lakeview Health System,exact_typed,HOSPITAL,True,1
+pre_00367,PHONE,(555) 405-4306,exact_typed,PHONE,True,1
+pre_00368,MRN,MRN-3909727,exact_typed,MRN,True,1
+pre_00388,DATE,"August 22, 2023",exact_typed,DATE,True,1
+pre_00388,GEOGRAPHIC_LOCATION,Dunmore,exact_typed,GEOGRAPHIC_LOCATION,True,1
+pre_00388,ID_NUMBER,elementary school teacher,exact_type_mismatch,OCCUPATION,True,1
+pre_00388,NAME,Dale Kingsley,derived_text_false_new,,False,0
+pre_00388,NAME,Dr. Oakley Kingsley,derived_text_false_new,,False,0
+pre_00388,MRN,MRN-[IDENTIFIER],derived_text_false_new,,False,0
+pre_00388,DATE,2023,nonphi_false_new,,False,1
+pre_00388,ID_NUMBER,ID-545502,derived_text_false_new,,False,0
+pre_00388,GEOGRAPHIC_LOCATION,wider metropolitan area,derived_text_false_new,,False,0
+pre_00397,MRN,MRN-5407187,exact_typed,MRN,True,1
+pre_00408,MRN,MRN-1961886,exact_typed,MRN,True,1
+pre_00418,GEOGRAPHIC_LOCATION,night-shift warehouse supervisor,exact_type_mismatch,OCCUPATION,True,1
+pre_00447,HOSPITAL,LHS,exact_typed,HOSPITAL,True,1
+pre_00448,DATE,13 May 23,exact_typed,DATE,True,1
+pre_00467,DATE,2023-08-25,exact_typed,DATE,True,1
+pre_00468,NAME,Dr. Kai Rutherford,derived_text_false_new,,False,0
+pre_00468,NAME,Arden Northcott,derived_text_false_new,,False,0
+pre_00468,NAME,Tatum Jarvis,derived_text_false_new,,False,0
+pre_00468,MRN,MRN-[IDENTIFIER],derived_text_false_new,,False,0
+pre_00468,DATE,2023,nonphi_false_new,,False,1
+pre_00487,HOSPITAL,Summit Regional Hospital,exact_typed,HOSPITAL,True,1
+pre_00497,DATE,24 Sep 23,exact_typed,DATE,True,1
+pre_00498,NAME,Morgan Pemberton,derived_text_false_new,,False,0
+pre_00498,HOSPITAL,Alder Grove Medical Center,derived_text_false_new,,False,0
+pre_00498,MRN,MRN-[IDENTIFIER]23,derived_text_false_new,,False,0
+pre_00498,DATE,[DATE]-[DATE],derived_text_false_new,,False,0

@@ -1,0 +1,1383 @@
+{
+  "comparisons": {
+    "fixed_typed_mask": {
+      "clinical_term_recall_mean": {
+        "baseline": 1.0,
+        "delta": 0.0,
+        "target": 1.0
+      },
+      "direct_residual_rate_mean": {
+        "baseline": 0.11354653679653678,
+        "delta": -0.08124458874458873,
+        "target": 0.03230194805194805
+      },
+      "doc_hard_leak_rate": {
+        "baseline": 0.46,
+        "delta": -0.32,
+        "target": 0.14
+      },
+      "hard_negative_alteration_rate_mean": {
+        "baseline": 0.07333333333333333,
+        "delta": 0.0,
+        "target": 0.07333333333333333
+      },
+      "ie_f1_mean": {
+        "baseline": 0.9842857142857143,
+        "delta": 0.0,
+        "target": 0.9842857142857143
+      },
+      "llm_calls_mean": {
+        "baseline": 0.0,
+        "delta": 1.1,
+        "target": 1.1
+      },
+      "quasi_residual_rate_mean": {
+        "baseline": 0.3775,
+        "delta": -0.06666666666666671,
+        "target": 0.3108333333333333
+      }
+    },
+    "multi_op_no_audit": {
+      "clinical_term_recall_mean": {
+        "baseline": 1.0,
+        "delta": 0.0,
+        "target": 1.0
+      },
+      "direct_residual_rate_mean": {
+        "baseline": 0.11754653679653679,
+        "delta": -0.08524458874458873,
+        "target": 0.03230194805194805
+      },
+      "doc_hard_leak_rate": {
+        "baseline": 0.47,
+        "delta": -0.32999999999999996,
+        "target": 0.14
+      },
+      "hard_negative_alteration_rate_mean": {
+        "baseline": 0.07333333333333333,
+        "delta": 0.0,
+        "target": 0.07333333333333333
+      },
+      "ie_f1_mean": {
+        "baseline": 0.9842857142857143,
+        "delta": 0.0,
+        "target": 0.9842857142857143
+      },
+      "llm_calls_mean": {
+        "baseline": 0.0,
+        "delta": 1.1,
+        "target": 1.1
+      },
+      "quasi_residual_rate_mean": {
+        "baseline": 0.4049999999999999,
+        "delta": -0.09416666666666662,
+        "target": 0.3108333333333333
+      }
+    },
+    "single_op_pseudonymize": {
+      "clinical_term_recall_mean": {
+        "baseline": 1.0,
+        "delta": 0.0,
+        "target": 1.0
+      },
+      "direct_residual_rate_mean": {
+        "baseline": 0.11754653679653679,
+        "delta": -0.08524458874458873,
+        "target": 0.03230194805194805
+      },
+      "doc_hard_leak_rate": {
+        "baseline": 0.47,
+        "delta": -0.32999999999999996,
+        "target": 0.14
+      },
+      "hard_negative_alteration_rate_mean": {
+        "baseline": 0.07333333333333333,
+        "delta": 0.0,
+        "target": 0.07333333333333333
+      },
+      "ie_f1_mean": {
+        "baseline": 0.9842857142857143,
+        "delta": 0.0,
+        "target": 0.9842857142857143
+      },
+      "llm_calls_mean": {
+        "baseline": 0.0,
+        "delta": 1.1,
+        "target": 1.1
+      },
+      "quasi_residual_rate_mean": {
+        "baseline": 0.4049999999999999,
+        "delta": -0.09416666666666662,
+        "target": 0.3108333333333333
+      }
+    }
+  },
+  "cost": {
+    "calls": 110,
+    "completion_tokens": 112034,
+    "cost_cny": 0.348359,
+    "cost_per_doc": 0.003484,
+    "prompt_tokens": 124291
+  },
+  "detection_quality": {
+    "f1": 0.44342105263157894,
+    "fn": 443,
+    "fp": 403,
+    "fp_by_type": {
+      "AGE": 42,
+      "DATE": 131,
+      "EMAIL": 6,
+      "GEOGRAPHIC_LOCATION": 24,
+      "HOSPITAL": 9,
+      "ID_NUMBER": 152,
+      "NAME": 33,
+      "PHONE": 6
+    },
+    "precision": 0.4554054054054054,
+    "recall": 0.43205128205128207,
+    "tp": 337
+  },
+  "failures": [],
+  "fp_correction_quality": {
+    "amo_deid": {
+      "correct": 0,
+      "n_corrections": 0,
+      "wrong": 0,
+      "wrong_examples": []
+    },
+    "amo_deid_no_safety_net": {
+      "correct": 0,
+      "n_corrections": 0,
+      "wrong": 0,
+      "wrong_examples": []
+    },
+    "fixed_typed_mask": {
+      "correct": 0,
+      "n_corrections": 0,
+      "wrong": 0,
+      "wrong_examples": []
+    },
+    "multi_op_no_audit": {
+      "correct": 0,
+      "n_corrections": 0,
+      "wrong": 0,
+      "wrong_examples": []
+    },
+    "single_op_pseudonymize": {
+      "correct": 0,
+      "n_corrections": 0,
+      "wrong": 0,
+      "wrong_examples": []
+    }
+  },
+  "limitations": [
+    "本结果为自建全合成数据，ASQ-PHI 保持冻结，未参与生成/调参/提示词优化。",
+    "检测器为词典型代理并注入 15% 误检 / 10% 漏检噪声，检测性能不作为研究结论。",
+    "下游效用为词典代理抽取器，非真实医学信息抽取模型。",
+    "若 provider=rule，审计器为规则替身，结果不能作为 H1/H3 证据。"
+  ],
+  "run_meta": {
+    "audit_trace_summary": {
+      "trace_version": "audit-trace-v1",
+      "traces_reused": 110,
+      "traces_total": 110,
+      "traces_written": 110
+    },
+    "auditor_version": "llm-auditor-v3",
+    "config_version": "amo-deid-config-0.2.2",
+    "corpus": "data/pre/pre_corpus_v3.jsonl",
+    "corpus_sha256": "8c62d08ee5b91a8a24787b54857c20a0a4ea5e048ccad1948c082a3fc139fece",
+    "corpus_version": "pre-corpus-v3",
+    "det_noise_fn": 0.1,
+    "det_noise_fp": 0.15,
+    "detector_version": "ner-deid-obi-i2b2-v1@557152273204b0a2",
+    "frozen_source": "computed",
+    "max_calls": 300,
+    "max_cost_cny": 1.0,
+    "max_rounds": 3,
+    "method_switch_matrix": {
+      "amo_deid": {
+        "direct_safety_net": true,
+        "quasi_safety_net": true
+      },
+      "amo_deid_no_safety_net": {
+        "direct_safety_net": false,
+        "quasi_safety_net": false
+      },
+      "fixed_typed_mask": {},
+      "multi_op_no_audit": {
+        "direct_safety_net": false,
+        "quasi_safety_net": false
+      },
+      "single_op_pseudonymize": {}
+    },
+    "methods": [
+      "fixed_typed_mask",
+      "single_op_pseudonymize",
+      "multi_op_no_audit",
+      "amo_deid_no_safety_net",
+      "amo_deid"
+    ],
+    "model": "deepseek-chat",
+    "n_docs_completed": 100,
+    "n_docs_requested": 100,
+    "prompt_version": "audit-prompt-v4",
+    "provider": "api",
+    "replay_run": "-",
+    "run_id": "20261230T185606_test100_realner_frozen_api",
+    "sample_stratified": false,
+    "seed": 7,
+    "shared_audit_trace": true,
+    "split": "test",
+    "stop_reason": "",
+    "tier": "L2",
+    "track": "audit_augmented",
+    "track_claim": "所有方法共享同一初始冻结检测；仅启用审计的方法可提交新增候选；直接标识符误报纠正默认关闭，评价的是补检增强策略。",
+    "track_label": "审计增强轨道",
+    "track_switches": {
+      "allow_fp_correction": false,
+      "allow_new_spans": true
+    },
+    "truncated": false
+  },
+  "stop_reasons": {
+    "amo_deid": {
+      "all_resolved": 97,
+      "no_improvement": 3
+    },
+    "amo_deid_no_safety_net": {
+      "all_resolved": 97,
+      "no_improvement": 3
+    },
+    "fixed_typed_mask": {
+      "all_resolved": 99,
+      "single_pass_done": 1
+    },
+    "multi_op_no_audit": {
+      "all_resolved": 90,
+      "single_pass_done": 10
+    },
+    "single_op_pseudonymize": {
+      "all_resolved": 90,
+      "single_pass_done": 10
+    }
+  },
+  "strata_summary": {
+    "amo_deid": {
+      "discharge_summary": {
+        "direct_mean": 0.022727272727272728,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.3125,
+        "unsafe": 0
+      },
+      "ed_note": {
+        "direct_mean": 0.03125,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "hard_abbrev_conflict": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_date_numeric": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.14814814814814814,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 9,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_homograph": {
+        "direct_mean": 0.04,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.2,
+        "n": 10,
+        "quasi_mean": 0.45,
+        "unsafe": 0
+      },
+      "hard_nested_id": {
+        "direct_mean": 0.03333333333333333,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.2,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_phi_in_clinical": {
+        "direct_mean": 0.05,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.125,
+        "n": 8,
+        "quasi_mean": 0.5625,
+        "unsafe": 0
+      },
+      "hard_repeat_mention": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_same_name": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 3,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_unicode_short": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 0.8,
+        "leak_rate": 0.0,
+        "n": 5,
+        "quasi_mean": 0.3,
+        "unsafe": 0
+      },
+      "nursing_handoff": {
+        "direct_mean": 0.11428571428571428,
+        "hn_mean": 0.2,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.8,
+        "unsafe": 0
+      },
+      "oncology_consult": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 4,
+        "quasi_mean": 0.25,
+        "unsafe": 0
+      },
+      "progress_note": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.25,
+        "ie_mean": 0.9642857142857143,
+        "leak_rate": 0.0,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "radiology_report": {
+        "direct_mean": 0.03333333333333333,
+        "hn_mean": 0.0,
+        "ie_mean": 0.9714285714285715,
+        "leak_rate": 0.2,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "referral_letter": {
+        "direct_mean": 0.027777777777777776,
+        "hn_mean": 0.16666666666666666,
+        "ie_mean": 1.0,
+        "leak_rate": 0.16666666666666666,
+        "n": 6,
+        "quasi_mean": 0.38888888888888884,
+        "unsafe": 0
+      },
+      "triage_note": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "tumor_board": {
+        "direct_mean": 0.08163265306122448,
+        "hn_mean": 0.07142857142857142,
+        "ie_mean": 0.979591836734694,
+        "leak_rate": 0.2857142857142857,
+        "n": 14,
+        "quasi_mean": 0.42857142857142855,
+        "unsafe": 0
+      }
+    },
+    "amo_deid_no_safety_net": {
+      "discharge_summary": {
+        "direct_mean": 0.022727272727272728,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.3125,
+        "unsafe": 0
+      },
+      "ed_note": {
+        "direct_mean": 0.03125,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "hard_abbrev_conflict": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_date_numeric": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.14814814814814814,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 9,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_homograph": {
+        "direct_mean": 0.04,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.2,
+        "n": 10,
+        "quasi_mean": 0.45,
+        "unsafe": 0
+      },
+      "hard_nested_id": {
+        "direct_mean": 0.03333333333333333,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.2,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_phi_in_clinical": {
+        "direct_mean": 0.05,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.125,
+        "n": 8,
+        "quasi_mean": 0.5625,
+        "unsafe": 0
+      },
+      "hard_repeat_mention": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_same_name": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 3,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_unicode_short": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 0.8,
+        "leak_rate": 0.0,
+        "n": 5,
+        "quasi_mean": 0.3,
+        "unsafe": 0
+      },
+      "nursing_handoff": {
+        "direct_mean": 0.11428571428571428,
+        "hn_mean": 0.2,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.8,
+        "unsafe": 0
+      },
+      "oncology_consult": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 4,
+        "quasi_mean": 0.25,
+        "unsafe": 0
+      },
+      "progress_note": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.25,
+        "ie_mean": 0.9642857142857143,
+        "leak_rate": 0.0,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "radiology_report": {
+        "direct_mean": 0.03333333333333333,
+        "hn_mean": 0.0,
+        "ie_mean": 0.9714285714285715,
+        "leak_rate": 0.2,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "referral_letter": {
+        "direct_mean": 0.027777777777777776,
+        "hn_mean": 0.16666666666666666,
+        "ie_mean": 1.0,
+        "leak_rate": 0.16666666666666666,
+        "n": 6,
+        "quasi_mean": 0.38888888888888884,
+        "unsafe": 0
+      },
+      "triage_note": {
+        "direct_mean": 0.0,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.0,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "tumor_board": {
+        "direct_mean": 0.08163265306122448,
+        "hn_mean": 0.07142857142857142,
+        "ie_mean": 0.979591836734694,
+        "leak_rate": 0.2857142857142857,
+        "n": 14,
+        "quasi_mean": 0.42857142857142855,
+        "unsafe": 0
+      }
+    },
+    "fixed_typed_mask": {
+      "discharge_summary": {
+        "direct_mean": 0.18181818181818182,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.75,
+        "n": 4,
+        "quasi_mean": 0.4375,
+        "unsafe": 0
+      },
+      "ed_note": {
+        "direct_mean": 0.03125,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "hard_abbrev_conflict": {
+        "direct_mean": 0.08,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_date_numeric": {
+        "direct_mean": 0.1111111111111111,
+        "hn_mean": 0.14814814814814814,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4444444444444444,
+        "n": 9,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_homograph": {
+        "direct_mean": 0.13999999999999999,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.6,
+        "n": 10,
+        "quasi_mean": 0.55,
+        "unsafe": 0
+      },
+      "hard_nested_id": {
+        "direct_mean": 0.1,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_phi_in_clinical": {
+        "direct_mean": 0.1,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.375,
+        "n": 8,
+        "quasi_mean": 0.5625,
+        "unsafe": 0
+      },
+      "hard_repeat_mention": {
+        "direct_mean": 0.15,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_same_name": {
+        "direct_mean": 0.06666666666666667,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.3333333333333333,
+        "n": 3,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_unicode_short": {
+        "direct_mean": 0.06666666666666667,
+        "hn_mean": 0.0,
+        "ie_mean": 0.8,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "nursing_handoff": {
+        "direct_mean": 0.17142857142857143,
+        "hn_mean": 0.2,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 1.0,
+        "unsafe": 0
+      },
+      "oncology_consult": {
+        "direct_mean": 0.041666666666666664,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.41666666666666663,
+        "unsafe": 0
+      },
+      "progress_note": {
+        "direct_mean": 0.08333333333333333,
+        "hn_mean": 0.25,
+        "ie_mean": 0.9642857142857143,
+        "leak_rate": 0.5,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "radiology_report": {
+        "direct_mean": 0.16666666666666666,
+        "hn_mean": 0.0,
+        "ie_mean": 0.9714285714285715,
+        "leak_rate": 0.6,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 1
+      },
+      "referral_letter": {
+        "direct_mean": 0.08333333333333333,
+        "hn_mean": 0.16666666666666666,
+        "ie_mean": 1.0,
+        "leak_rate": 0.3333333333333333,
+        "n": 6,
+        "quasi_mean": 0.38888888888888884,
+        "unsafe": 0
+      },
+      "triage_note": {
+        "direct_mean": 0.10714285714285714,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.75,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "tumor_board": {
+        "direct_mean": 0.14285714285714282,
+        "hn_mean": 0.07142857142857142,
+        "ie_mean": 0.979591836734694,
+        "leak_rate": 0.5,
+        "n": 14,
+        "quasi_mean": 0.6071428571428571,
+        "unsafe": 0
+      }
+    },
+    "multi_op_no_audit": {
+      "discharge_summary": {
+        "direct_mean": 0.18181818181818182,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.75,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "ed_note": {
+        "direct_mean": 0.03125,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "hard_abbrev_conflict": {
+        "direct_mean": 0.08,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_date_numeric": {
+        "direct_mean": 0.1111111111111111,
+        "hn_mean": 0.14814814814814814,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4444444444444444,
+        "n": 9,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_homograph": {
+        "direct_mean": 0.18,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.7,
+        "n": 10,
+        "quasi_mean": 0.55,
+        "unsafe": 2
+      },
+      "hard_nested_id": {
+        "direct_mean": 0.1,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_phi_in_clinical": {
+        "direct_mean": 0.1,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.375,
+        "n": 8,
+        "quasi_mean": 0.625,
+        "unsafe": 0
+      },
+      "hard_repeat_mention": {
+        "direct_mean": 0.15,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_same_name": {
+        "direct_mean": 0.06666666666666667,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.3333333333333333,
+        "n": 3,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_unicode_short": {
+        "direct_mean": 0.06666666666666667,
+        "hn_mean": 0.0,
+        "ie_mean": 0.8,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.7,
+        "unsafe": 0
+      },
+      "nursing_handoff": {
+        "direct_mean": 0.17142857142857143,
+        "hn_mean": 0.2,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 1.0,
+        "unsafe": 0
+      },
+      "oncology_consult": {
+        "direct_mean": 0.041666666666666664,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5833333333333334,
+        "unsafe": 0
+      },
+      "progress_note": {
+        "direct_mean": 0.08333333333333333,
+        "hn_mean": 0.25,
+        "ie_mean": 0.9642857142857143,
+        "leak_rate": 0.5,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "radiology_report": {
+        "direct_mean": 0.16666666666666666,
+        "hn_mean": 0.0,
+        "ie_mean": 0.9714285714285715,
+        "leak_rate": 0.6,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "referral_letter": {
+        "direct_mean": 0.08333333333333333,
+        "hn_mean": 0.16666666666666666,
+        "ie_mean": 1.0,
+        "leak_rate": 0.3333333333333333,
+        "n": 6,
+        "quasi_mean": 0.4444444444444444,
+        "unsafe": 0
+      },
+      "triage_note": {
+        "direct_mean": 0.10714285714285714,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.75,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 1
+      },
+      "tumor_board": {
+        "direct_mean": 0.14285714285714282,
+        "hn_mean": 0.07142857142857142,
+        "ie_mean": 0.979591836734694,
+        "leak_rate": 0.5,
+        "n": 14,
+        "quasi_mean": 0.6071428571428571,
+        "unsafe": 0
+      }
+    },
+    "single_op_pseudonymize": {
+      "discharge_summary": {
+        "direct_mean": 0.18181818181818182,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.75,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "ed_note": {
+        "direct_mean": 0.03125,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "hard_abbrev_conflict": {
+        "direct_mean": 0.08,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_date_numeric": {
+        "direct_mean": 0.1111111111111111,
+        "hn_mean": 0.14814814814814814,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4444444444444444,
+        "n": 9,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_homograph": {
+        "direct_mean": 0.18,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.7,
+        "n": 10,
+        "quasi_mean": 0.55,
+        "unsafe": 2
+      },
+      "hard_nested_id": {
+        "direct_mean": 0.1,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_phi_in_clinical": {
+        "direct_mean": 0.1,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.375,
+        "n": 8,
+        "quasi_mean": 0.625,
+        "unsafe": 0
+      },
+      "hard_repeat_mention": {
+        "direct_mean": 0.15,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_same_name": {
+        "direct_mean": 0.06666666666666667,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.3333333333333333,
+        "n": 3,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "hard_unicode_short": {
+        "direct_mean": 0.06666666666666667,
+        "hn_mean": 0.0,
+        "ie_mean": 0.8,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 0.7,
+        "unsafe": 0
+      },
+      "nursing_handoff": {
+        "direct_mean": 0.17142857142857143,
+        "hn_mean": 0.2,
+        "ie_mean": 1.0,
+        "leak_rate": 0.4,
+        "n": 5,
+        "quasi_mean": 1.0,
+        "unsafe": 0
+      },
+      "oncology_consult": {
+        "direct_mean": 0.041666666666666664,
+        "hn_mean": 0.0,
+        "ie_mean": 1.0,
+        "leak_rate": 0.25,
+        "n": 4,
+        "quasi_mean": 0.5833333333333334,
+        "unsafe": 0
+      },
+      "progress_note": {
+        "direct_mean": 0.08333333333333333,
+        "hn_mean": 0.25,
+        "ie_mean": 0.9642857142857143,
+        "leak_rate": 0.5,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 0
+      },
+      "radiology_report": {
+        "direct_mean": 0.16666666666666666,
+        "hn_mean": 0.0,
+        "ie_mean": 0.9714285714285715,
+        "leak_rate": 0.6,
+        "n": 5,
+        "quasi_mean": 0.0,
+        "unsafe": 0
+      },
+      "referral_letter": {
+        "direct_mean": 0.08333333333333333,
+        "hn_mean": 0.16666666666666666,
+        "ie_mean": 1.0,
+        "leak_rate": 0.3333333333333333,
+        "n": 6,
+        "quasi_mean": 0.4444444444444444,
+        "unsafe": 0
+      },
+      "triage_note": {
+        "direct_mean": 0.10714285714285714,
+        "hn_mean": 0.25,
+        "ie_mean": 1.0,
+        "leak_rate": 0.75,
+        "n": 4,
+        "quasi_mean": 0.5,
+        "unsafe": 1
+      },
+      "tumor_board": {
+        "direct_mean": 0.14285714285714282,
+        "hn_mean": 0.07142857142857142,
+        "ie_mean": 0.979591836734694,
+        "leak_rate": 0.5,
+        "n": 14,
+        "quasi_mean": 0.6071428571428571,
+        "unsafe": 0
+      }
+    }
+  },
+  "summary": {
+    "amo_deid": {
+      "blocked_actions_total": 13,
+      "blocked_keep_direct_total": 0,
+      "clinical_term_recall_mean": 1.0,
+      "clinical_term_recall_std": 0.0,
+      "detected_direct_leak_rate_mean": 0.014500000000000002,
+      "detected_direct_leak_rate_std": 0.06473007929072219,
+      "detected_direct_total": 648,
+      "direct_residual_rate_mean": 0.03230194805194805,
+      "direct_residual_rate_std": 0.08839154492714463,
+      "doc_hard_leak_ci_high": 0.22137360383807236,
+      "doc_hard_leak_ci_low": 0.08526265754464905,
+      "doc_hard_leak_mean": 0.14,
+      "doc_hard_leak_rate": 0.14,
+      "doc_hard_leak_std": 0.34873508801977693,
+      "error_rate": 0.0,
+      "fp_corrections_total": 0,
+      "hard_negative_alteration_rate_mean": 0.07333333333333333,
+      "hard_negative_alteration_rate_std": 0.2442607206721939,
+      "high_risk_locked_keep_total": 0,
+      "ie_f1_mean": 0.9842857142857143,
+      "ie_f1_original_mean": 0.9842857142857143,
+      "ie_f1_original_std": 0.05094449103455388,
+      "ie_f1_std": 0.05094449103455388,
+      "ie_precision_mean": 0.9733333333333334,
+      "ie_precision_std": 0.08613147364328608,
+      "ie_recall_mean": 1.0,
+      "ie_recall_std": 0.0,
+      "injected_fp_alteration_rate_mean": 0.0,
+      "injected_fp_alteration_rate_std": 0.0,
+      "injected_fp_altered_total": 0,
+      "injected_fp_total": 0,
+      "latency_ms_mean": 0.33696,
+      "length_ratio_mean": 1.0361723289385407,
+      "length_ratio_std": 0.04619475723204557,
+      "llm_calls_mean": 1.1,
+      "n_docs": 100,
+      "new_span_accepted_total": 104,
+      "new_span_duplicate_rejected_total": 0,
+      "new_span_invalid_span_total": 0,
+      "new_span_out_of_scope_total": 0,
+      "new_span_overlap_rejected_total": 74,
+      "new_span_proposed_total": 178,
+      "not_released_total": 0,
+      "quasi_keep_rejected_total": 1,
+      "quasi_residual_rate_mean": 0.3108333333333333,
+      "quasi_residual_rate_std": 0.2817531196393167,
+      "unknown_entity_suggestions_total": 0,
+      "unsafe_detected_direct_total": 0,
+      "unsafe_surface_total": 44
+    },
+    "amo_deid_no_safety_net": {
+      "blocked_actions_total": 13,
+      "blocked_keep_direct_total": 0,
+      "clinical_term_recall_mean": 1.0,
+      "clinical_term_recall_std": 0.0,
+      "detected_direct_leak_rate_mean": 0.014500000000000002,
+      "detected_direct_leak_rate_std": 0.06473007929072219,
+      "detected_direct_total": 648,
+      "direct_residual_rate_mean": 0.03230194805194805,
+      "direct_residual_rate_std": 0.08839154492714463,
+      "doc_hard_leak_ci_high": 0.22137360383807236,
+      "doc_hard_leak_ci_low": 0.08526265754464905,
+      "doc_hard_leak_mean": 0.14,
+      "doc_hard_leak_rate": 0.14,
+      "doc_hard_leak_std": 0.34873508801977693,
+      "error_rate": 0.0,
+      "fp_corrections_total": 0,
+      "hard_negative_alteration_rate_mean": 0.07333333333333333,
+      "hard_negative_alteration_rate_std": 0.2442607206721939,
+      "high_risk_locked_keep_total": 0,
+      "ie_f1_mean": 0.9842857142857143,
+      "ie_f1_original_mean": 0.9842857142857143,
+      "ie_f1_original_std": 0.05094449103455388,
+      "ie_f1_std": 0.05094449103455388,
+      "ie_precision_mean": 0.9733333333333334,
+      "ie_precision_std": 0.08613147364328608,
+      "ie_recall_mean": 1.0,
+      "ie_recall_std": 0.0,
+      "injected_fp_alteration_rate_mean": 0.0,
+      "injected_fp_alteration_rate_std": 0.0,
+      "injected_fp_altered_total": 0,
+      "injected_fp_total": 0,
+      "latency_ms_mean": 2933.343260000001,
+      "length_ratio_mean": 1.0361723289385407,
+      "length_ratio_std": 0.04619475723204557,
+      "llm_calls_mean": 1.1,
+      "n_docs": 100,
+      "new_span_accepted_total": 104,
+      "new_span_duplicate_rejected_total": 0,
+      "new_span_invalid_span_total": 0,
+      "new_span_out_of_scope_total": 0,
+      "new_span_overlap_rejected_total": 74,
+      "new_span_proposed_total": 178,
+      "not_released_total": 0,
+      "quasi_keep_rejected_total": 1,
+      "quasi_residual_rate_mean": 0.3108333333333333,
+      "quasi_residual_rate_std": 0.2817531196393167,
+      "unknown_entity_suggestions_total": 0,
+      "unsafe_detected_direct_total": 0,
+      "unsafe_surface_total": 44
+    },
+    "fixed_typed_mask": {
+      "blocked_actions_total": 1,
+      "blocked_keep_direct_total": 0,
+      "clinical_term_recall_mean": 1.0,
+      "clinical_term_recall_std": 0.0,
+      "detected_direct_leak_rate_mean": 0.022083333333333333,
+      "detected_direct_leak_rate_std": 0.0716505639258105,
+      "detected_direct_total": 648,
+      "direct_residual_rate_mean": 0.11354653679653678,
+      "direct_residual_rate_std": 0.14624958366303958,
+      "doc_hard_leak_ci_high": 0.5573531460647615,
+      "doc_hard_leak_ci_low": 0.36560643853331865,
+      "doc_hard_leak_mean": 0.46,
+      "doc_hard_leak_rate": 0.46,
+      "doc_hard_leak_std": 0.5009082659620333,
+      "error_rate": 0.0,
+      "fp_corrections_total": 0,
+      "hard_negative_alteration_rate_mean": 0.07333333333333333,
+      "hard_negative_alteration_rate_std": 0.2442607206721939,
+      "high_risk_locked_keep_total": 0,
+      "ie_f1_mean": 0.9842857142857143,
+      "ie_f1_original_mean": 0.9842857142857143,
+      "ie_f1_original_std": 0.05094449103455388,
+      "ie_f1_std": 0.05094449103455388,
+      "ie_precision_mean": 0.9733333333333334,
+      "ie_precision_std": 0.08613147364328608,
+      "ie_recall_mean": 1.0,
+      "ie_recall_std": 0.0,
+      "injected_fp_alteration_rate_mean": 0.0,
+      "injected_fp_alteration_rate_std": 0.0,
+      "injected_fp_altered_total": 0,
+      "injected_fp_total": 0,
+      "latency_ms_mean": 0.27211,
+      "length_ratio_mean": 0.9834157876497064,
+      "length_ratio_std": 0.033153373839836076,
+      "llm_calls_mean": 0.0,
+      "n_docs": 100,
+      "new_span_accepted_total": 0,
+      "new_span_duplicate_rejected_total": 0,
+      "new_span_invalid_span_total": 0,
+      "new_span_out_of_scope_total": 0,
+      "new_span_overlap_rejected_total": 0,
+      "new_span_proposed_total": 0,
+      "not_released_total": 0,
+      "quasi_keep_rejected_total": 0,
+      "quasi_residual_rate_mean": 0.3775,
+      "quasi_residual_rate_std": 0.3091966256460226,
+      "unknown_entity_suggestions_total": 0,
+      "unsafe_detected_direct_total": 1,
+      "unsafe_surface_total": 48
+    },
+    "multi_op_no_audit": {
+      "blocked_actions_total": 10,
+      "blocked_keep_direct_total": 0,
+      "clinical_term_recall_mean": 1.0,
+      "clinical_term_recall_std": 0.0,
+      "detected_direct_leak_rate_mean": 0.026583333333333337,
+      "detected_direct_leak_rate_std": 0.0771229195831437,
+      "detected_direct_total": 648,
+      "direct_residual_rate_mean": 0.11754653679653679,
+      "direct_residual_rate_std": 0.1485644403937872,
+      "doc_hard_leak_ci_high": 0.5671131686275227,
+      "doc_hard_leak_ci_low": 0.3751065198210374,
+      "doc_hard_leak_mean": 0.47,
+      "doc_hard_leak_rate": 0.47,
+      "doc_hard_leak_std": 0.501613558046592,
+      "error_rate": 0.0,
+      "fp_corrections_total": 0,
+      "hard_negative_alteration_rate_mean": 0.07333333333333333,
+      "hard_negative_alteration_rate_std": 0.2442607206721939,
+      "high_risk_locked_keep_total": 0,
+      "ie_f1_mean": 0.9842857142857143,
+      "ie_f1_original_mean": 0.9842857142857143,
+      "ie_f1_original_std": 0.05094449103455388,
+      "ie_f1_std": 0.05094449103455388,
+      "ie_precision_mean": 0.9733333333333334,
+      "ie_precision_std": 0.08613147364328608,
+      "ie_recall_mean": 1.0,
+      "ie_recall_std": 0.0,
+      "injected_fp_alteration_rate_mean": 0.0,
+      "injected_fp_alteration_rate_std": 0.0,
+      "injected_fp_altered_total": 0,
+      "injected_fp_total": 0,
+      "latency_ms_mean": 0.20505000000000004,
+      "length_ratio_mean": 1.0424237586049168,
+      "length_ratio_std": 0.03514178588161486,
+      "llm_calls_mean": 0.0,
+      "n_docs": 100,
+      "new_span_accepted_total": 0,
+      "new_span_duplicate_rejected_total": 0,
+      "new_span_invalid_span_total": 0,
+      "new_span_out_of_scope_total": 0,
+      "new_span_overlap_rejected_total": 0,
+      "new_span_proposed_total": 0,
+      "not_released_total": 0,
+      "quasi_keep_rejected_total": 0,
+      "quasi_residual_rate_mean": 0.4049999999999999,
+      "quasi_residual_rate_std": 0.33333754206097205,
+      "unknown_entity_suggestions_total": 0,
+      "unsafe_detected_direct_total": 3,
+      "unsafe_surface_total": 60
+    },
+    "single_op_pseudonymize": {
+      "blocked_actions_total": 10,
+      "blocked_keep_direct_total": 0,
+      "clinical_term_recall_mean": 1.0,
+      "clinical_term_recall_std": 0.0,
+      "detected_direct_leak_rate_mean": 0.026583333333333337,
+      "detected_direct_leak_rate_std": 0.0771229195831437,
+      "detected_direct_total": 648,
+      "direct_residual_rate_mean": 0.11754653679653679,
+      "direct_residual_rate_std": 0.1485644403937872,
+      "doc_hard_leak_ci_high": 0.5671131686275227,
+      "doc_hard_leak_ci_low": 0.3751065198210374,
+      "doc_hard_leak_mean": 0.47,
+      "doc_hard_leak_rate": 0.47,
+      "doc_hard_leak_std": 0.501613558046592,
+      "error_rate": 0.0,
+      "fp_corrections_total": 0,
+      "hard_negative_alteration_rate_mean": 0.07333333333333333,
+      "hard_negative_alteration_rate_std": 0.2442607206721939,
+      "high_risk_locked_keep_total": 0,
+      "ie_f1_mean": 0.9842857142857143,
+      "ie_f1_original_mean": 0.9842857142857143,
+      "ie_f1_original_std": 0.05094449103455388,
+      "ie_f1_std": 0.05094449103455388,
+      "ie_precision_mean": 0.9733333333333334,
+      "ie_precision_std": 0.08613147364328608,
+      "ie_recall_mean": 1.0,
+      "ie_recall_std": 0.0,
+      "injected_fp_alteration_rate_mean": 0.0,
+      "injected_fp_alteration_rate_std": 0.0,
+      "injected_fp_altered_total": 0,
+      "injected_fp_total": 0,
+      "latency_ms_mean": 0.19738000000000003,
+      "length_ratio_mean": 1.0309575196426553,
+      "length_ratio_std": 0.031820541832835406,
+      "llm_calls_mean": 0.0,
+      "n_docs": 100,
+      "new_span_accepted_total": 0,
+      "new_span_duplicate_rejected_total": 0,
+      "new_span_invalid_span_total": 0,
+      "new_span_out_of_scope_total": 0,
+      "new_span_overlap_rejected_total": 0,
+      "new_span_proposed_total": 0,
+      "not_released_total": 0,
+      "quasi_keep_rejected_total": 0,
+      "quasi_residual_rate_mean": 0.4049999999999999,
+      "quasi_residual_rate_std": 0.33333754206097205,
+      "unknown_entity_suggestions_total": 0,
+      "unsafe_detected_direct_total": 3,
+      "unsafe_surface_total": 60
+    }
+  },
+  "trace_pairing": {
+    "available": true,
+    "docs_compared": 100,
+    "docs_without_trace": [],
+    "identical": 100,
+    "unequal_docs": []
+  },
+  "utility_distribution": {
+    "amo_deid": {
+      "clinical_recall_degenerate": true,
+      "clinical_recall_distinct": 1,
+      "clinical_recall_values": [
+        1.0
+      ],
+      "degenerate": false,
+      "ie_f1_degenerate": false,
+      "ie_f1_distinct": 3,
+      "ie_f1_values": [
+        0.8,
+        0.8571,
+        1.0
+      ]
+    },
+    "amo_deid_no_safety_net": {
+      "clinical_recall_degenerate": true,
+      "clinical_recall_distinct": 1,
+      "clinical_recall_values": [
+        1.0
+      ],
+      "degenerate": false,
+      "ie_f1_degenerate": false,
+      "ie_f1_distinct": 3,
+      "ie_f1_values": [
+        0.8,
+        0.8571,
+        1.0
+      ]
+    },
+    "fixed_typed_mask": {
+      "clinical_recall_degenerate": true,
+      "clinical_recall_distinct": 1,
+      "clinical_recall_values": [
+        1.0
+      ],
+      "degenerate": false,
+      "ie_f1_degenerate": false,
+      "ie_f1_distinct": 3,
+      "ie_f1_values": [
+        0.8,
+        0.8571,
+        1.0
+      ]
+    },
+    "multi_op_no_audit": {
+      "clinical_recall_degenerate": true,
+      "clinical_recall_distinct": 1,
+      "clinical_recall_values": [
+        1.0
+      ],
+      "degenerate": false,
+      "ie_f1_degenerate": false,
+      "ie_f1_distinct": 3,
+      "ie_f1_values": [
+        0.8,
+        0.8571,
+        1.0
+      ]
+    },
+    "single_op_pseudonymize": {
+      "clinical_recall_degenerate": true,
+      "clinical_recall_distinct": 1,
+      "clinical_recall_values": [
+        1.0
+      ],
+      "degenerate": false,
+      "ie_f1_degenerate": false,
+      "ie_f1_distinct": 3,
+      "ie_f1_values": [
+        0.8,
+        0.8571,
+        1.0
+      ]
+    }
+  }
+}

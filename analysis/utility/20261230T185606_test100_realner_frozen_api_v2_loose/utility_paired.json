@@ -1,0 +1,202 @@
+{
+  "amo_deid|raw_undeidentified|strict_f1": {
+    "mean_delta": -0.001,
+    "ci_low": -0.0356,
+    "ci_high": 0.0343,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 18,
+    "worsened": 18,
+    "tied": 64
+  },
+  "amo_deid|raw_undeidentified|lenient_f1": {
+    "mean_delta": 0.0049,
+    "ci_low": -0.0216,
+    "ci_high": 0.0296,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 11,
+    "worsened": 7,
+    "tied": 82
+  },
+  "amo_deid|fixed_typed_mask|strict_f1": {
+    "mean_delta": -0.0546,
+    "ci_low": -0.0837,
+    "ci_high": -0.0278,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 10,
+    "worsened": 21,
+    "tied": 69
+  },
+  "amo_deid|fixed_typed_mask|lenient_f1": {
+    "mean_delta": 0.0021,
+    "ci_low": -0.016,
+    "ci_high": 0.0202,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 7,
+    "worsened": 6,
+    "tied": 87
+  },
+  "amo_deid_no_safety_net|raw_undeidentified|strict_f1": {
+    "mean_delta": -0.001,
+    "ci_low": -0.0356,
+    "ci_high": 0.0343,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 18,
+    "worsened": 18,
+    "tied": 64
+  },
+  "amo_deid_no_safety_net|raw_undeidentified|lenient_f1": {
+    "mean_delta": 0.0049,
+    "ci_low": -0.0216,
+    "ci_high": 0.0296,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 11,
+    "worsened": 7,
+    "tied": 82
+  },
+  "amo_deid_no_safety_net|fixed_typed_mask|strict_f1": {
+    "mean_delta": -0.0546,
+    "ci_low": -0.0837,
+    "ci_high": -0.0278,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 10,
+    "worsened": 21,
+    "tied": 69
+  },
+  "amo_deid_no_safety_net|fixed_typed_mask|lenient_f1": {
+    "mean_delta": 0.0021,
+    "ci_low": -0.016,
+    "ci_high": 0.0202,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 7,
+    "worsened": 6,
+    "tied": 87
+  },
+  "fixed_typed_mask|raw_undeidentified|strict_f1": {
+    "mean_delta": 0.0535,
+    "ci_low": 0.0143,
+    "ci_high": 0.0945,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 27,
+    "worsened": 14,
+    "tied": 59
+  },
+  "fixed_typed_mask|raw_undeidentified|lenient_f1": {
+    "mean_delta": 0.0028,
+    "ci_low": -0.0227,
+    "ci_high": 0.0262,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 11,
+    "worsened": 6,
+    "tied": 83
+  },
+  "fixed_typed_mask|fixed_typed_mask|strict_f1": {
+    "mean_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 0,
+    "worsened": 0,
+    "tied": 100
+  },
+  "fixed_typed_mask|fixed_typed_mask|lenient_f1": {
+    "mean_delta": 0.0,
+    "ci_low": 0.0,
+    "ci_high": 0.0,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 0,
+    "worsened": 0,
+    "tied": 100
+  },
+  "multi_op_no_audit|raw_undeidentified|strict_f1": {
+    "mean_delta": -0.0267,
+    "ci_low": -0.0575,
+    "ci_high": 0.0047,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 11,
+    "worsened": 22,
+    "tied": 67
+  },
+  "multi_op_no_audit|raw_undeidentified|lenient_f1": {
+    "mean_delta": 0.0003,
+    "ci_low": -0.0273,
+    "ci_high": 0.0256,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 11,
+    "worsened": 7,
+    "tied": 82
+  },
+  "multi_op_no_audit|fixed_typed_mask|strict_f1": {
+    "mean_delta": -0.0802,
+    "ci_low": -0.1119,
+    "ci_high": -0.0493,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 5,
+    "worsened": 28,
+    "tied": 67
+  },
+  "multi_op_no_audit|fixed_typed_mask|lenient_f1": {
+    "mean_delta": -0.0025,
+    "ci_low": -0.0211,
+    "ci_high": 0.0156,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 6,
+    "worsened": 6,
+    "tied": 88
+  },
+  "single_op_pseudonymize|raw_undeidentified|strict_f1": {
+    "mean_delta": -0.0391,
+    "ci_low": -0.0662,
+    "ci_high": -0.0121,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 8,
+    "worsened": 23,
+    "tied": 69
+  },
+  "single_op_pseudonymize|raw_undeidentified|lenient_f1": {
+    "mean_delta": -0.0097,
+    "ci_low": -0.0362,
+    "ci_high": 0.0147,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 9,
+    "worsened": 8,
+    "tied": 83
+  },
+  "single_op_pseudonymize|fixed_typed_mask|strict_f1": {
+    "mean_delta": -0.0926,
+    "ci_low": -0.1259,
+    "ci_high": -0.0607,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 5,
+    "worsened": 30,
+    "tied": 65
+  },
+  "single_op_pseudonymize|fixed_typed_mask|lenient_f1": {
+    "mean_delta": -0.0125,
+    "ci_low": -0.0319,
+    "ci_high": 0.0066,
+    "clusters": 50,
+    "docs": 100,
+    "improved": 5,
+    "worsened": 8,
+    "tied": 87
+  }
+}

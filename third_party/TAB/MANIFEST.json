@@ -1,0 +1,62 @@
+{
+  "dataset": "TAB (Text Anonymization Benchmark)",
+  "version": "tab-v1.0",
+  "source_repo": "NorskRegnesentral/text-anonymization-benchmark",
+  "license": {
+    "id": "MIT",
+    "copyright": "Copyright (C) 2021-2026 Norsk Regnesentral",
+    "repo_file": "LICENSE.txt",
+    "repo_sha256": "c6b9126b22df0996fafbb9510ced36a85d8da5c95ffa49ae5319389e31c2f508",
+    "saved_copy": "data/TAB/LICENSE.txt",
+    "saved_copy_sha256": "c6b9126b22df0996fafbb9510ced36a85d8da5c95ffa49ae5319389e31c2f508",
+    "readme_statement": "TAB is released under an MIT License."
+  },
+  "download": {
+    "download_date_local": "2026-12-30",
+    "downloaded_at_local": "2026-12-30T19:18:19+08:00",
+    "method": "git clone --depth 1",
+    "repo_dir": "data/TAB_repo",
+    "git": {
+      "commit": "558e09e26d6b36f5f78440074e6a233946d98bd9",
+      "commit_metadata": "558e09e26d6b36f5f78440074e6a233946d98bd9|2026-01-19 15:19:28 +0100|Merge pull request #9 from zerbarus/master",
+      "describe": "558e09e",
+      "remote_url": "https://github.com/NorskRegnesentral/text-anonymization-benchmark.git"
+    }
+  },
+  "files": {
+    "echr_train.json": {
+      "size_bytes": 48586778,
+      "sha256": "4c32ca0081b6d9f0bebf1f702185b302bff26948a29a511f1f540d94a481c78b"
+    },
+    "echr_dev.json": {
+      "size_bytes": 12975955,
+      "sha256": "7f04db1eb4f28c96d0685a72d86a48adc2cd7b09e6a88af5dc6b5a0855d1fd3e"
+    },
+    "echr_test.json": {
+      "size_bytes": 13449138,
+      "sha256": "b3ef4bc88dbc0e0a8dc88b7f608393167e1c2882ebf19544509d4003646c0086"
+    },
+    "LICENSE.txt": {
+      "size_bytes": 1097,
+      "sha256": "c6b9126b22df0996fafbb9510ced36a85d8da5c95ffa49ae5319389e31c2f508"
+    },
+    "evaluation.py": {
+      "size_bytes": 36953,
+      "sha256": "762d0f0961a01983a2552f61cd71b28121fe5d60060141bd29c3bcdb2ce17e5b"
+    },
+    "guidelines.md": {
+      "size_bytes": 19788,
+      "sha256": "cbd72dcb48d323c77fcbce4fa6401680afd48207e047e93dff85d3ebebcd298e"
+    },
+    "README.md": {
+      "size_bytes": 3512,
+      "sha256": "81a4d41a06f5962c90df94361e453216b12d510e50120c98d0648e4f909c032d"
+    }
+  },
+  "notes": [
+    "原始文件只读保存于 data/TAB_repo/，未做任何修改。",
+    "data/TAB/LICENSE.txt 为官方 LICENSE.txt 的逐字节副本。",
+    "数据 split：train=1014、dev=127、test=127，共 1268 篇。",
+    "ASQ-PHI 与 TAB 都未用于训练、调参或提示词优化；TAB 仅作外部迁移验证。"
+  ]
+}

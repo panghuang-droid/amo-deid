@@ -1,0 +1,10 @@
+{
+  "max_rounds": 3,
+  "max_llm_calls": 3,
+  "min_exposed_improvement": 1,
+  "mask_style": "bracket",
+  "protect_clinical": true,
+  "fail_closed": true,
+  "direct_safety_net": true,
+  "forbid_replacement_containing_source": true
+}

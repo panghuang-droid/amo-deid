@@ -1,0 +1,225 @@
+{
+  "fn_total": 1665,
+  "bootstrap": {
+    "fixed_typed_mask|leak|all": [
+      -0.7183634633682208,
+      -0.7459562321598477,
+      -0.6907706945765937,
+      1051
+    ],
+    "fixed_typed_mask|leak|asq_phi_positive": [
+      -0.9074519230769231,
+      -0.9278846153846154,
+      -0.8870192307692307,
+      832
+    ],
+    "fixed_typed_mask|leak|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "fixed_typed_mask|direct|all": [
+      -0.38704408499841403,
+      -0.4045195052331114,
+      -0.36917221693625163,
+      1051
+    ],
+    "fixed_typed_mask|direct|asq_phi_positive": [
+      -0.4889222756410254,
+      -0.5049278846153846,
+      -0.47285657051282065,
+      832
+    ],
+    "fixed_typed_mask|direct|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "fixed_typed_mask|quasi|all": [
+      -0.30256898192197906,
+      -0.3292102759276879,
+      -0.27497621313035203,
+      1051
+    ],
+    "fixed_typed_mask|quasi|asq_phi_positive": [
+      -0.38221153846153844,
+      -0.4152644230769231,
+      -0.34915865384615385,
+      832
+    ],
+    "fixed_typed_mask|quasi|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "single_op_pseudonymize|leak|all": [
+      -0.7183634633682208,
+      -0.7459562321598477,
+      -0.6907706945765937,
+      1051
+    ],
+    "single_op_pseudonymize|leak|asq_phi_positive": [
+      -0.9074519230769231,
+      -0.9278846153846154,
+      -0.8870192307692307,
+      832
+    ],
+    "single_op_pseudonymize|leak|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "single_op_pseudonymize|direct|all": [
+      -0.38728195369489354,
+      -0.4047256581033937,
+      -0.3695052331113219,
+      1051
+    ],
+    "single_op_pseudonymize|direct|asq_phi_positive": [
+      -0.48922275641025614,
+      -0.5051883012820517,
+      -0.4730769230769235,
+      832
+    ],
+    "single_op_pseudonymize|direct|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "single_op_pseudonymize|quasi|all": [
+      -0.30256898192197906,
+      -0.3292102759276879,
+      -0.27497621313035203,
+      1051
+    ],
+    "single_op_pseudonymize|quasi|asq_phi_positive": [
+      -0.38221153846153844,
+      -0.4152644230769231,
+      -0.34915865384615385,
+      832
+    ],
+    "single_op_pseudonymize|quasi|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "multi_op_no_audit|leak|all": [
+      -0.7183634633682208,
+      -0.7459562321598477,
+      -0.6907706945765937,
+      1051
+    ],
+    "multi_op_no_audit|leak|asq_phi_positive": [
+      -0.9074519230769231,
+      -0.9278846153846154,
+      -0.8870192307692307,
+      832
+    ],
+    "multi_op_no_audit|leak|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "multi_op_no_audit|direct|all": [
+      -0.38728195369489354,
+      -0.4047256581033937,
+      -0.3695052331113219,
+      1051
+    ],
+    "multi_op_no_audit|direct|asq_phi_positive": [
+      -0.48922275641025614,
+      -0.5051883012820517,
+      -0.4730769230769235,
+      832
+    ],
+    "multi_op_no_audit|direct|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "multi_op_no_audit|quasi|all": [
+      -0.30256898192197906,
+      -0.3292102759276879,
+      -0.27497621313035203,
+      1051
+    ],
+    "multi_op_no_audit|quasi|asq_phi_positive": [
+      -0.38221153846153844,
+      -0.4152644230769231,
+      -0.34915865384615385,
+      832
+    ],
+    "multi_op_no_audit|quasi|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "amo_deid_no_safety_net|leak|all": [
+      0.0,
+      0.0,
+      0.0,
+      1051
+    ],
+    "amo_deid_no_safety_net|leak|asq_phi_positive": [
+      0.0,
+      0.0,
+      0.0,
+      832
+    ],
+    "amo_deid_no_safety_net|leak|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "amo_deid_no_safety_net|direct|all": [
+      0.0,
+      0.0,
+      0.0,
+      1051
+    ],
+    "amo_deid_no_safety_net|direct|asq_phi_positive": [
+      0.0,
+      0.0,
+      0.0,
+      832
+    ],
+    "amo_deid_no_safety_net|direct|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ],
+    "amo_deid_no_safety_net|quasi|all": [
+      0.0,
+      0.0,
+      0.0,
+      1051
+    ],
+    "amo_deid_no_safety_net|quasi|asq_phi_positive": [
+      0.0,
+      0.0,
+      0.0,
+      832
+    ],
+    "amo_deid_no_safety_net|quasi|asq_hard_negative": [
+      0.0,
+      0.0,
+      0.0,
+      219
+    ]
+  },
+  "hn": {
+    "docs": 219,
+    "changed": 154
+  }
+}
