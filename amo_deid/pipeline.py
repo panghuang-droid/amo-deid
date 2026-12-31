@@ -44,6 +44,27 @@ def derive_date_shift(doc_id: str, seed: int) -> int:
     return -(int(digest[:4], 16) % 150 + 30)
 
 
+def unresolved_stale_entities(
+    state: DocumentState, tier: Tier, config: PolicyConfig
+) -> List[SensitiveEntity]:
+    """未处理且仍在隐私档位范围内的 stale 实体。"""
+    return [
+        entity for entity in state.entities
+        if entity.stale and not entity.handled
+        and config.in_tier_scope(entity.type, tier)
+    ]
+
+
+def stale_terminal_reason(
+    entities: Sequence[SensitiveEntity], config: PolicyConfig
+) -> str:
+    if any(config.risk_class_of(entity.type) in (
+            RiskClass.DIRECT.value, RiskClass.DIRECT_DATE.value)
+           for entity in entities):
+        return "stale_direct_unresolved"
+    return "stale_entity_unresolved"
+
+
 class _OriginalSpanTracker:
     """把多轮改写中发生变化的当前文本区间映射回原始文本坐标。
 
@@ -190,10 +211,19 @@ class DeidEngine:
             record.exposed_before = len(before_entities)
 
             if not before_entities:
-                record.stop_reason = "all_resolved"
+                stale_entities = unresolved_stale_entities(state, tier, config)
+                if stale_entities:
+                    reason = stale_terminal_reason(stale_entities, config)
+                    record.stop_reason = reason
+                    record.errors.extend(
+                        "stale_unresolved:{}:{}".format(
+                            entity.entity_id, entity.type)
+                        for entity in stale_entities)
+                else:
+                    record.stop_reason = "all_resolved"
                 record.latency_ms = (time.time() - round_started) * 1000
                 result.rounds.append(record)
-                stop_reason = "all_resolved"
+                stop_reason = record.stop_reason
                 break
 
             try:
@@ -345,8 +375,16 @@ class DeidEngine:
             record.latency_ms = (time.time() - round_started) * 1000
 
             improvement = record.exposed_before - record.exposed_after
-            if record.exposed_after == 0:
+            stale_entities = unresolved_stale_entities(state, tier, config)
+            if record.exposed_after == 0 and not stale_entities:
                 record.stop_reason = "all_resolved"
+            elif stale_entities and record.exposed_after == 0:
+                record.stop_reason = stale_terminal_reason(
+                    stale_entities, config)
+                record.errors.extend(
+                    "stale_unresolved:{}:{}".format(
+                        entity.entity_id, entity.type)
+                    for entity in stale_entities)
             elif improvement < config.min_exposed_improvement:
                 record.stop_reason = "no_improvement"
             elif round_index + 1 >= config.max_rounds:
@@ -359,6 +397,30 @@ class DeidEngine:
                 stop_reason = record.stop_reason
                 break
 
+        unresolved_stale = unresolved_stale_entities(state, tier, config)
+        stale_reason = (
+            stale_terminal_reason(unresolved_stale, config)
+            if unresolved_stale else "")
+        prior_stop_reason = (
+            result.rounds[-1].stop_reason if result.rounds else stop_reason)
+        if unresolved_stale:
+            if not result.rounds:
+                result.rounds.append(RoundRecord(round_index=0))
+            last = result.rounds[-1]
+            last.stop_reason = stale_reason
+            existing_errors = set(last.errors)
+            for entity in unresolved_stale:
+                message = "stale_unresolved:{}:{}".format(
+                    entity.entity_id, entity.type)
+                if message not in existing_errors:
+                    last.errors.append(message)
+                    existing_errors.add(message)
+            stop_reason = stale_reason
+            status = "controlled_failure"
+            error = error or stale_reason
+            if prior_stop_reason and prior_stop_reason != stale_reason:
+                result.metrics["prior_stop_reason"] = prior_stop_reason
+
         result.text_out = state.text
         result.llm_calls = budget.calls
         result.latency_ms = (time.time() - started) * 1000
@@ -368,6 +430,13 @@ class DeidEngine:
             result.rounds[-1].stop_reason = stop_reason or "max_rounds_reached"
         result.metrics["stop_reason"] = (
             result.rounds[-1].stop_reason if result.rounds else "no_rounds")
+        result.metrics["quarantine"] = bool(unresolved_stale)
+        result.metrics["quarantine_reason"] = stale_reason
+        result.metrics["stale_unresolved_n"] = len(unresolved_stale)
+        result.metrics["stale_unresolved_direct_n"] = sum(
+            1 for entity in unresolved_stale
+            if config.risk_class_of(entity.type) in (
+                RiskClass.DIRECT.value, RiskClass.DIRECT_DATE.value))
         result.metrics["pending_after"] = len(
             pending_entities(state, tier, config))
         result.metrics["guardrail_blocked"] = sum(

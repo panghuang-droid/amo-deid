@@ -41,7 +41,7 @@ third_party/TAB/           Official TAB manifest and MIT license (no raw text)
 data/TAB_repo/evaluation.py Official TAB evaluation.py (MIT; no raw text)
 third_party/ASQ_PHI/       ASQ-PHI conversion script and quality report (no raw text)
 tests/                     Unit and integration tests (unittest)
-tools/                     Corpus generation, evaluation, statistics, and replay scripts
+tools/                     Corpus generation, evaluation, statistics, replay, occurrence-aware and partial-residual evaluation scripts
 ```
 
 ## 3. Environment
@@ -150,6 +150,18 @@ This entry uses the deterministic rule detector and rule auditor and does **not*
 - `tools/offline_d_replay.py` requires TAB raw texts and full TAB audit traces, which are not included.
 - **The full LLM audit trace for the self-built primary run is not publicly released in this candidate.** Do not claim that the full audit trajectory is publicly available. Only already-reviewed derived results, statistics, file fingerprints/result hashes, and evaluation/reproduction scripts are included.
 - No API calls are needed or performed by the offline checks in this candidate.
+
+### 6.5 Stale-entity safety and occurrence/partial-residual evaluation updates
+
+- `amo_deid/pipeline.py` includes the reviewed stale-entity termination safeguard: when no pending in-scope entities remain, unresolved in-scope stale entities are checked before an `all_resolved` stop. An unresolved stale direct entity terminates as `controlled_failure` with `stop_reason=stale_direct_unresolved` and `quarantine=True`; a quasi-identifier-only stale state terminates as `stale_entity_unresolved` under the same quarantine accounting. Output text, status, and action trace are retained for review. The same stale terminal check runs after edits that leave no exposed in-scope entities and at loop exit. Across frozen logs stale=0, so this path was exercised only by offline tests and no frozen result was regenerated.
+- Offline regression/characterization tests (no API key, no network):
+  ```bash
+  python tests/test_stale_safety.py
+  python tests/test_occurrence_and_span_handling.py
+  python -m unittest tests.test_partial_residual_eval
+  python -m unittest discover -s tests -p "test_*.py"
+  ```
+- `tools/occurrence_aware_eval.py` is the reviewed occurrence-aware candidate-quality evaluation script; `tools/partial_residual_eval.py` is the reviewed document-set aggregation/evaluation script for partial residual occurrences. Both are offline and make no API calls. They are included for provenance; a full run requires non-redistributed ASQ-PHI/TAB inputs, corresponding frozen run artifacts, and cached replay/audit inputs that are not included in this repository. The public copy of `partial_residual_eval.py` omits generation of pending manual-review label CSVs; no human labels or unverified document-level review lists are redistributed.
 
 ## 7. Licensing, attribution, and publication status
 
