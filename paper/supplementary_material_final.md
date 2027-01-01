@@ -104,8 +104,8 @@ The 50-document `engineering-dev` subset (drawn from TAB dev) was used only for 
 
 | Source (split) | Proposed | Accepted | Exact | Type mismatch | Boundary | Partial | Self-ref/derived | Non-PHI | Misadd | Overlap rejected | Invalid span | Duplicate |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Self-built real-NER (test, 100) | 178 | 104 | 52 | 7 | 2 | — | 36 | 7 | — | 74 | 0 | 0 |
-| ASQ-PHI (1,051) | 1,774 | 1,764 | 1,321 | 229 | 15 | — | 8 | 191 | — | 10 | 0 | 0 |
+| Self-built real-NER (test, 100) | 178 | 104 | 52 | 7 | 2 | — | 43 | 0 | — | 74 | 0 | 0 |
+| ASQ-PHI (1,051) | 1,774 | 1,764 | 1,321 | 229 | 108 | — | 11 | 95 | — | 10 | 0 | 0 |
 | TAB (test, 127) | 985 | 805 | 611 | — | — | 150 | — | — | 44 | 170 | 10 | 0 |
 | TAB (dev, 127) | 1,064 | 837 | 683 | — | — | 128 | — | — | 26 | 220 | 7 | 0 |
 | TAB (train complete-case, 1,012) | 8,219 | 6,079 | 3,975 | — | — | 1,225 | — | — | 879 | 2,104 | 36 | 0 |
