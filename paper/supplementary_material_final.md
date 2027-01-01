@@ -2,19 +2,17 @@
 
 **Article:** Structured LLM Audit with Deterministic Guardrails for Sensitive-Span Recovery in De-Identification
 
-**Note on references:** Reference numbers [1]–[22] follow the main article. Supplementary tables are generated from frozen evaluation outputs; no new experiments or API calls were performed for this supplement.
-
----
+Note on references: Reference numbers [1]–[25] follow the main article. Supplementary tables are generated from frozen evaluation outputs; no new experiments or API calls were performed for this supplement.
 
 ## Supplementary Note S1. Statistical sensitivity, stability, and bootstrap resolution
 
 ### S1.1 Role of the primary and sensitivity analyses
 
-**Self-built real-NER test.** The primary privacy evidence is the `vp_id` cluster paired percentile bootstrap 95% CI (B=5,000, seed=7, 50 clusters). When a primary p-value is reported, it is the exact two-sided cluster-level sign-flip permutation test (permutation unit: `vp_id` cluster; test statistic: mean paired document difference; `B = 2^50` complete sign-flip enumeration by dynamic programming; seed not applicable; Holm family: AMO-DeID vs `fixed_typed_mask`, `single_op_pseudonymize`, `multi_op_no_audit`, endpoint `doc_hard_leak`). The exact raw p-values are `1/2^26` (vs fixed) and `1/2^27` (vs single and multi); all three Holm-adjusted values are `3/2^27 = 2.2351741791e-08`. A Monte Carlo check with B=100,000 and seed 20261231 produced zero exceedances, consistent with the exact p-values being below the check's `1/100,001` resolution.
+**Self-built real-NER test.** The primary privacy evidence is the `vp_id` cluster paired percentile bootstrap 95% CI (B=5,000, seed=7, 50 clusters). When a primary p-value is reported, it is the exact two-sided cluster-level sign-flip permutation test (permutation unit: `vp_id` cluster; test statistic: mean paired document difference; all `2^50` sign-flip assignments enumerated by dynamic programming; no seed is applicable; Holm family: AMO-DeID vs `fixed_typed_mask`, `single_op_pseudonymize`, `multi_op_no_audit`, endpoint `doc_hard_leak`). The exact raw p-values are `1/2^26` (vs fixed) and `1/2^27` (vs single and multi); all three Holm-adjusted values are `3/2^27 = 2.2351741791e-08`. A Monte Carlo check with B=100,000 and seed 20261231 produced zero exceedances, consistent with the exact p-values being below the check's `1/100,001` resolution. The paired bootstrap uses 0-based order statistics at indices 125 and 4,874 with no interpolation; single-method doc_hard_leak intervals in Tables S3 and S4 are Wilson score 95% CIs, distinct from paired bootstrap intervals.
 
 The following two analyses are **sensitivity analyses only**:
 
-> The CI-derived normal approximation uses the cluster-bootstrap interval but additionally assumes a symmetric, approximately normal sampling distribution. The ordinary document-level McNemar test ignores within-patient clustering. Both are sensitivity analyses.
+The CI-derived normal approximation uses the cluster-bootstrap interval but additionally assumes a symmetric, approximately normal sampling distribution. The ordinary document-level McNemar test ignores within-patient clustering. Both are sensitivity analyses.
 
 **ASQ-PHI.** Documents are treated as independent units; the primary p-value is the exact two-sided McNemar test on paired binary `doc_hard_leak` for the three comparisons, with Holm adjustment over the family of three. Each comparison has 755 improved and 0 worsened documents; raw `p = 2^−754 = 1.0553178144e−227`; Holm-adjusted `p = 3 × 2^−754 = 3.1659534432e−227`.
 
@@ -23,17 +21,17 @@ The following two analyses are **sensitivity analyses only**:
 ### Table S1. Self-built real-NER test sensitivity analyses (not cluster-adjusted primary tests)
 
 | Comparison (AMO-DeID vs) | Normal-approx raw p | Normal-approx Holm p | Unclustered McNemar b/c | Unclustered McNemar raw p | Unclustered McNemar Holm p |
-|---|---:|---:|---:|---:|---:|
+| --- | --- | --- | --- | --- | --- |
 | fixed_typed_mask | 3.1945557311e-12 | 3.1945557311e-12 | 32 / 0 | 4.6566129e-10 | 6.9849193e-10 |
 | single_op_pseudonymize | 6.6391336873e-13 | 1.9917401062e-12 | 33 / 0 | 2.3283064e-10 | 6.9849193e-10 |
 | multi_op_no_audit | 6.6391336873e-13 | 1.9917401062e-12 | 33 / 0 | 2.3283064e-10 | 6.9849193e-10 |
 
-*Normal approximation:* `SE = (CI_upper − CI_lower)/(2 × 1.96)`, `z = |mean|/SE`, `p = 2(1 − Φ(|z|))`, using the `vp_id` cluster-bootstrap CI; it is not a bootstrap-count p-value and is not an unclustered interval. It additionally assumes a symmetric, approximately normal sampling distribution. *Unclustered McNemar:* exact two-sided McNemar on paired binary `doc_hard_leak` (b=improved, c=worsened), treating the 100 documents as independent; it ignores within-`vp_id` clustering. The primary analysis remains the `vp_id` cluster bootstrap CI and the exact cluster-level sign-flip test (Section 4.7 of the main article).
+Normal approximation: `SE = (CI_upper − CI_lower)/(2 × 1.96)`, `z = |mean|/SE`, `p = 2(1 − Φ(|z|))`, using the `vp_id` cluster-bootstrap CI; it is not a bootstrap-count p-value and is not an unclustered interval. It additionally assumes a symmetric, approximately normal sampling distribution. Unclustered McNemar: exact two-sided McNemar on paired binary `doc_hard_leak` (b=improved, c=worsened), treating the 100 documents as independent; it ignores within-`vp_id` clustering. The primary analysis remains the `vp_id` cluster bootstrap CI and the exact cluster-level sign-flip test (Section 4.7 of the main article).
 
 ### Table S2. TAB test bootstrap stability, B=1,000 versus B=5,000 (seed=20261230)
 
 | Comparison | Metric | B=1,000 Δ [95% CI] | B=5,000 Δ [95% CI] | Max CI endpoint shift | Same CI-exclusion conclusion |
-|---|---|---|---:|---|
+| --- | --- | --- | --- | --- | --- |
 | amo_deid vs fixed_typed_mask | token_f1 | 0.059810 [0.049862, 0.070446] | 0.059810 [0.049928, 0.070784] | 0.000338 | Yes |
 | amo_deid vs fixed_typed_mask | recall_direct | 0.078652 [0.040569, 0.121623] | 0.078652 [0.043435, 0.119784] | 0.002866 | Yes |
 | amo_deid vs fixed_typed_mask | recall_quasi | 0.171260 [0.141706, 0.201595] | 0.171260 [0.141748, 0.203218] | 0.001623 | Yes |
@@ -50,32 +48,30 @@ The following two analyses are **sensitivity analyses only**:
 | amo_deid vs amo_deid_no_safety_net | recall_direct | 0.000000 [0.000000, 0.000000] | 0.000000 [0.000000, 0.000000] | 0.000000 | Yes |
 | amo_deid vs amo_deid_no_safety_net | recall_quasi | 0.000000 [0.000000, 0.000000] | 0.000000 [0.000000, 0.000000] | 0.000000 | Yes |
 
-Maximum absolute CI endpoint shift across all categories/comparisons/metrics was 0.004953; all point estimates were unchanged and zero CI-exclusion conclusions changed.
+Maximum absolute CI endpoint shift across all categories/comparisons/metrics was 0.004953, observed for dev_engineering / amo_deid_vs_fixed_delete / recall_quasi (B=1,000 lower 0.119230 versus B=5,000 lower 0.114277); all point estimates were unchanged and zero CI-exclusion conclusions changed. The dev_engineering rows are not shown in this table; the maximum shift of 0.004953 quoted above refers to that 50-document engineering-debugging subset. The maximum shift among the TAB test rows shown here was 0.004847. This largest TAB-test shift was for fixed_delete / recall_direct. dev_engineering is a 50-document engineering debugging subset drawn from TAB dev, not an independent validation set.
 
 ### S1.2 TAB finite-sample resolution note (descriptive; no p-values reported)
 
 TAB inference in the main article uses paired percentile 95% CIs only. For the empirical bootstrap count with B=5,000, a zero count on one side would give a one-sided add-one corrected value of `1/(B+1) = 1/5001 = 0.000199960`; the doubled two-sided form is `2/(B+1) = 2/5001 = 0.000399920`. Because the main article reports no TAB p-values, these finite-sample bounds are resolution notes, not confirmatory tests, and no multiplicity-adjusted TAB claim is made.
 
----
-
 ## Supplementary Note S2. Additional results and full accounting tables
 
 ### Table S3. Rule-detector dev/test results (n=100 each; dictionary-proxy utility only)
 
-| Split | Method | `doc_hard_leak` (95% CI) | Direct residual | Quasi residual | Hard-negative altered | Proxy IE F1 |
-|---|---|---:|---:|---:|---:|---:|
+| Split | Method | doc_hard_leak (95% Wilson CI) | Direct residual | Quasi residual | Hard-negative altered | Proxy IE F1 |
+| --- | --- | --- | --- | --- | --- | --- |
 | dev | fixed/single/multi | 0.560 [0.462, 0.653] | 0.1437 | 0.3783 | 0.0067 | 0.9829 |
 | dev | C / D | 0.190 [0.125, 0.278] | 0.0467 | 0.3292 | 0.0167 | 0.9829 |
 | test | fixed | 0.650 [0.553, 0.736] | 0.1744 | 0.3917 | 0.0233 | 0.9843 |
 | test | single / multi | 0.660 [0.563, 0.745] | 0.1784 | 0.3917 | 0.0233 | 0.9843 |
 | test | C / D | 0.330 [0.246, 0.427] | 0.0646 | 0.3125 | 0.0333 | 0.9843 |
 
-Rule-detector runs have no strict/lenient real-IE result; the proxy F1 is non-discriminative and is not evidence of clinical utility preservation. On the rule test, 87 candidates were accepted and covered 76 initially missed spans (dev: 71 accepted, 67 covered); 3 test candidates were overlap-rejected and 0 invalid.
+Rule-detector runs have no strict/lenient real-IE result; the proxy F1 is non-discriminative and is not evidence of clinical utility preservation. On the rule test, 87 candidates were accepted and covered 76 initially missed gold spans under the earlier same-text no-overlap definition (dev: 71 accepted, 67 covered); 3 test candidates were overlap-rejected and 0 invalid. Rule-test candidates are not part of the occurrence-aware Table S6 accounting. Single-method doc_hard_leak intervals in Table S3 are Wilson score 95% CIs; paired comparisons use the paired bootstrap intervals described in Section 4.7 of the main article.
 
 ### Table S4. Real-NER dev results (n=100; frozen dev, not the primary test)
 
-| Method | `doc_hard_leak` (95% CI) | Direct residual | Quasi residual | Hard-negative altered | Strict IE F1 | Lenient IE F1 | Accepted new spans |
-|---|---:|---:|---:|---:|---:|---:|---:|
+| Method | doc_hard_leak (95% Wilson CI) | Direct residual | Quasi residual | Hard-negative altered | Strict IE F1 | Lenient IE F1 | Accepted new spans |
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | raw_undeidentified | — | — | — | — | 0.6898 | 0.9211 | 0 |
 | fixed_typed_mask | 0.450 [0.356, 0.548] | 0.1085 | 0.3750 | 0.0167 | 0.7626 | 0.9343 | 0 |
 | single_op_pseudonymize | 0.450 [0.356, 0.548] | 0.1085 | 0.3875 | 0.0167 | 0.6832 | 0.9210 | 0 |
@@ -83,12 +79,12 @@ Rule-detector runs have no strict/lenient real-IE result; the proxy F1 is non-di
 | amo_deid_no_safety_net (C) | 0.150 [0.093, 0.233] | 0.0594 | 0.3200 | 0.0167 | 0.7017 | 0.9238 | 53 |
 | amo_deid (D) | 0.130 [0.078, 0.210] | 0.0394 | 0.3200 | 0.0167 | 0.7017 | 0.9238 | 55 |
 
-Two C documents (`pre_00235`, `pre_00445`) ended in controlled failure because of invalid JSON; the full C/D dev difference (0.150 vs 0.130) is an availability difference. On the 98 trace-consistent documents, both C and D had `doc_hard_leak` 0.1327.
+Two C documents (`pre_00235`, `pre_00445`) ended in controlled failure because of invalid JSON; the full C/D dev difference (0.150 vs 0.130) is an availability difference. On the 98 trace-consistent documents, both C and D had `doc_hard_leak` 0.1327. Single-method doc_hard_leak intervals in Table S4 are Wilson score 95% CIs; paired comparisons use the paired cluster-bootstrap intervals described in Section 4.7 of the main article.
 
 ### Table S5. TAB dev and train complete-case results (official TAB metrics)
 
 | Split | Method | Token recall | Mention recall | Token precision | Token F1 | DIRECT recall | QUASI recall |
-|---|---|---:|---:|---:|---:|---:|---:|
+| --- | --- | --- | --- | --- | --- | --- | --- |
 | dev (127) | fixed/single/multi/fixed_delete | 0.6940 | 0.6061 | 0.6140 | 0.6516 | 0.8616 | 0.5960 |
 | dev (127) | C / D | 0.8013 | 0.7495 | 0.6440 | 0.7141 | 0.9542 | 0.7583 |
 | train complete-case (1,012) | fixed | 0.6927 | 0.5902 | 0.6466 | 0.6689 | 0.8610 | 0.6067 |
@@ -98,24 +94,24 @@ Two C documents (`pre_00235`, `pre_00445`) ended in controlled failure because o
 
 The 50-document `engineering-dev` subset (drawn from TAB dev) was used only for engineering debugging, not as an independent validation set. TAB dev and train complete-case results are auxiliary; TAB test is the primary transfer result.
 
-**NO_MASK diagnostics (dev and train complete-case).** On TAB dev, the proportion of gold NO_MASK/confidential spans altered was 0.6383 for C/D versus 0.6110 for fixed baselines; confidential NO_MASK altered was 0.2246 versus 0.2105; confidential required untouched was 0.5580 versus 0.7000. On train complete-case, the corresponding values were 0.6332 versus 0.6037; 0.2198 versus 0.2121; and 0.7071 versus 0.7420. These are gold-annotation diagnostics, not compliance claims.
+NO_MASK diagnostics (dev and train complete-case). These mention-level diagnostics use original gold TAB mentions accumulated across annotators (micro counts), and a mention is counted as altered when any changed output span overlaps its original interval (span_start < mention_end and span_end > mention_start), without requiring full containment. On TAB dev, C/D altered 5,848/9,162 (0.6383) gold NO_MASK mentions versus 5,598/9,162 (0.6110) for fixed baselines; confidential NO_MASK mentions altered were 64/285 (0.2246) versus 60/285 (0.2105); confidential-required mentions untouched were 452/810 (0.5580) versus 567/810 (0.7000). On train complete-case, the corresponding counts were 19,695/31,104 (0.6332) versus 18,777/31,104 (0.6037); 257/1,169 (0.2198) versus 248/1,169 (0.2121); and 1,598/2,260 (0.7071) versus 1,677/2,260 (0.7420). These are gold-annotation diagnostics, not compliance claims.
 
 ### Table S6. Full candidate-quality accounting
 
-| Source (split) | Proposed | Accepted | Exact | Type mismatch | Boundary | Partial | Self-ref/derived | Non-PHI | Misadd | Overlap rejected | Invalid span | Duplicate |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Source (split) | Proposed | Accepted | Exact | Type mismatch | Boundary | Partial | derived_unjudgeable | Non-PHI | Misadd | Overlap rejected | Invalid span | Duplicate |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Self-built real-NER (test, 100) | 178 | 104 | 52 | 7 | 2 | — | 43 | 0 | — | 74 | 0 | 0 |
 | ASQ-PHI (1,051) | 1,774 | 1,764 | 1,321 | 229 | 108 | — | 11 | 95 | — | 10 | 0 | 0 |
-| TAB (test, 127) | 985 | 805 | 611 | — | — | 150 | — | — | 44 | 170 | 10 | 0 |
-| TAB (dev, 127) | 1,064 | 837 | 683 | — | — | 128 | — | — | 26 | 220 | 7 | 0 |
-| TAB (train complete-case, 1,012) | 8,219 | 6,079 | 3,975 | — | — | 1,225 | — | — | 879 | 2,104 | 36 | 0 |
+| TAB (test, 127) | 985 | 805 | 602 | — | — | 159 | — | — | 44 | 170 | 10 | 0 |
+| TAB (dev, 127) | 1,064 | 837 | 669 | — | — | 142 | — | — | 26 | 220 | 7 | 0 |
+| TAB (train complete-case, 1,012) | 8,219 | 6,079 | 3,867 | — | — | 1,334 | — | — | 878 | 2,104 | 36 | 0 |
 
-*Notes.* Self-built and ASQ labels are defined in Section 3.4 of the main article: `derived_text_false_new` means accepted text absent from the original document (present only in the current state); `non-PHI` means present in the original text without overlapping gold. `boundary` and `type mismatch` are evaluated against original gold; acceptance itself uses the current-state validation rules. ASQ has 229 type mismatches (219 `HOSPITAL` vs gold `GEOGRAPHIC_LOCATION`), 15 boundary extensions, 8 self-referential false-new spans, and 191 non-PHI false-new spans (53 in hard-negative documents); the 53 hard-negative non-gold candidates are audit-specific, separate from the 153 hard-negative documents altered by shared AGE processing. For TAB, engineering-dev contributed 398 proposed/301 accepted (243 exact + 46 partial + 12 misadd; 95 overlap, 2 invalid) and the remaining dev documents contributed 666 proposed/536 accepted (440 + 82 + 14; 125 overlap, 5 invalid). All counts in this table are extracted from frozen summaries.
+Notes. Self-built and ASQ labels are defined in Section 3.4 of the main article: exact_typed, exact_type_mismatch, and boundary_extend are evaluated against original gold; derived_unjudgeable means the accepted surface is absent from the original document or cannot be mapped back to it (present only in current state or unmappable), and is not classified as a semantic error; non-PHI means the surface occurs in the original text without an overlapping gold span. Acceptance itself uses current-state validation rules. ASQ has 1,321 exact typed, 229 type mismatches (219 HOSPITAL vs gold GEOGRAPHIC_LOCATION), 108 boundary extensions, 11 derived_unjudgeable spans, and 95 non-PHI candidates; the 53 hard-negative non-gold candidate spans are distributed across 51 hard-negative documents and are audit-specific, separate from the 154 hard-negative documents altered under the shared policy (153 AGE-driven and 1 involving HOSPITAL). For TAB, counts are occurrence-aligned (test 602 exact / 159 partial / 44 misadd; the earlier text-level test counts 611/150/44 are retained for comparison). Dev and train complete-case totals are 837 accepted (669 exact + 142 partial + 26 misadd) and 6,079 accepted (3,867 + 1,334 + 878), respectively. Engineering-dev contributed 398 proposed and 301 accepted candidates; the remaining dev documents contributed 666 proposed and 536 accepted. Acceptance and rejection counts come from frozen summaries; occurrence-aware quality labels were recomputed offline from frozen logs and original annotations, without new API calls or model outputs.
 
 ### Table S7. TAB coverage and failure accounting
 
 | Split | Docs | Planned method-docs | Present | Successful | Failed | Missing | Paired trace | Status |
-|---|---:|---:|---:|---:|---:|---:|---:|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | train | 1,014 | 6,084 | 6,082 | 6,080 | 2 | 2 | 1,012 | incomplete |
 | dev | 127 | 762 | 762 | 762 | 0 | 0 | 127 | complete |
 | test | 127 | 762 | 762 | 762 | 0 | 0 | 127 | complete |
@@ -126,7 +122,7 @@ Both failures are train documents (`001-70931`, `001-96951`) in condition C with
 ### Table S8. TAB frozen-price cost accounting
 
 | TAB phase | Attempts | Accounted calls | Prompt tokens | Completion tokens | Frozen-price estimate (CNY) |
-|---|---:|---:|---:|---:|---:|
+| --- | --- | --- | --- | --- | --- |
 | original partial before resume | 2,348 | 2,288 | 8,052,128 | 2,843,471 | 13.739070 |
 | authorized resume API phase | 249 | 249 | 619,723 | 305,499 | 1.230721 |
 | offline D replay | 0 | 0 | 0 | 0 | 0.000000 |
@@ -140,7 +136,7 @@ All CNY values are frozen-price estimates (CNY 1/2 per million prompt/completion
 The table below contains all rows of the frozen TAB paired bootstrap output for train complete-case, dev, and test (90 rows; including the zero-difference C/D comparisons). The empirical bootstrap p-value column from the raw output is intentionally omitted because no TAB p-values are reported; estimates and 95% percentile CIs are shown as stored. `method_a` and `method_b` are the compared methods (`method_a - method_b`); `n_docs` is 1,012 for train complete-case, 127 for dev, and 127 for test.
 
 | Split | Comparison | Metric | n | Method A | Method B | A pooled | B pooled | Pooled Δ [95% CI] | Per-doc mean Δ [95% CI] | B | Seed |
-|---|---|---|---:|---|---|---:|---:|---|---|---:|---|
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | train cc | amo_deid_no_safety_net | token_recall | 1012 | amo_deid | amo_deid_no_safety_net | 0.750197 | 0.750197 | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] | 5000 | 20261230 |
 | train cc | amo_deid_no_safety_net | mention_recall | 1012 | amo_deid | amo_deid_no_safety_net | 0.672698 | 0.672698 | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] | 5000 | 20261230 |
 | train cc | amo_deid_no_safety_net | token_precision | 1012 | amo_deid | amo_deid_no_safety_net | 0.656046 | 0.656046 | 0.0 [0.0, 0.0] | 0.0 [0.0, 0.0] | 5000 | 20261230 |
@@ -232,10 +228,12 @@ The table below contains all rows of the frozen TAB paired bootstrap output for 
 | test | single_op_pseudonymize | recall_direct | 127 | amo_deid | single_op_pseudonymize | 0.962835 | 0.884183 | 0.078652 [0.043513, 0.117543] | 0.073251 [0.043929, 0.105261] | 5000 | 20261230 |
 | test | single_op_pseudonymize | recall_quasi | 127 | amo_deid | single_op_pseudonymize | 0.743355 | 0.572095 | 0.17126 [0.142179, 0.202887] | 0.163085 [0.143145, 0.183987] | 5000 | 20261230 |
 
----
-
 ## Supplementary Note S3. Supplementary data files and code provenance
 
-- The complete TAB paired bootstrap rows in machine-readable form correspond to **Table S9** above; all estimates were generated from the frozen official per-document TAB metrics.
-- All synthetic clinical texts and ASQ-PHI texts sent to the external API were synthetic; no real patient records or private clinical data were sent. TAB texts sent to the API are public non-clinical ECHR judgments.
-- No API key, account token, or local sensitive configuration appears in the main article or this supplement.
+The complete TAB paired bootstrap rows in machine-readable form correspond to **Table S9** above; all estimates were generated from the frozen official per-document TAB metrics.
+
+All synthetic clinical texts and ASQ-PHI texts sent to the external API were synthetic; no real patient records or private clinical data were sent. TAB texts sent to the API are public non-clinical ECHR judgments.
+
+No API key, account token, or local sensitive configuration appears in the main article or this supplement.
+
+Provenance layers are distinct: offline unit tests; derived statistic recomputation; cached-response replay with no API calls; and new API regeneration (not performed in this revision).
